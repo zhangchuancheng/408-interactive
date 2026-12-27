@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1c120b">
-<title>408 · 两分的背面 | 序章</title>
+<title>408 · 两分的背面 | 三分钟看懂考研 408</title>
 <style>
 :root{color-scheme:dark;--ivory:#fff4d9;--honey:#f1ce89;--gold:#e0bb79;--serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;--sans:"Microsoft YaHei","PingFang SC",sans-serif;--num:"Times New Roman","Noto Serif SC",serif;--h:100svh;--bw:min(19vw,23.6svh,274px);--bh:calc(var(--bw)*1.37);--gap:calc(var(--bw)*.234);--span:calc(3 * var(--bw) + 2 * var(--gap));--paper:#f1e3bd;--pencil:#ab3022}
 *{box-sizing:border-box}
@@ -300,6 +300,523 @@ svg{display:block;overflow:visible;flex-shrink:0}
  #room[data-wait=true] #opt::after{left:calc(100% + 1vw)}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}}
+/* 三分钟短版 · 纸条与来信 */
+#room:is([data-view=letter],[data-view=engine],[data-view=paper],[data-view=pair]) :is(#intro,#volumes,#order){visibility:hidden}
+.stage3{position:absolute;inset:9% 0 16%;z-index:2}
+#room:is([data-view=letter],[data-view=engine],[data-view=paper],[data-view=pair]) #action{top:85%}
+#room[data-mode=idle] #opt{font:500 clamp(13px,1.78svh,20px) var(--serif);letter-spacing:.04em;color:#fff0ce}
+#room[data-mode=idle] #action{gap:2.45vw}
+#room[data-mode=idle] #opt:hover{color:white}
+#room:not([data-mode=idle]) #action{min-height:5.5svh}
+#room:is([data-view=letter],[data-view=engine],[data-view=paper],[data-view=pair]) .primary{font-size:clamp(14px,1.9svh,21px);min-height:clamp(36px,5.7svh,58px);padding-inline:1.7em}
+#room[data-view=engine]::before{opacity:1;background:linear-gradient(#07191fd1,#041816a8,#021519cf)}
+#room[data-view=engine] #cue,#room[data-view=engine] .textbtn{color:#dff5e7}
+#room[data-view=engine] #track{--honey:#d7eab9}
+#track:before{content:"";height:7px;inset:-2px 0;position:absolute;pointer-events:none;background:linear-gradient(to right,transparent 38.82%,#fff2d9b3 38.82% 38.99%,transparent 38.99% 66.55%,#fff2d9b3 66.55% 66.78%,transparent 66.78% 77.66%,#fff2d9b3 77.66% 77.86%,transparent 77.86%)}
+#menu3{margin:auto;background:#f8edd3;color:#392d22;border:0;padding:clamp(18px,4.3svh,44px) clamp(19px,4vw,58px);width:min(91vw,550px);max-height:94svh;box-shadow:0 18px 80px #0009;overflow:auto;font-family:var(--serif)}
+#menu3:before,.mail3:before,#rule3:before,.placard3:before,.draw3:before{content:"";inset:0;position:absolute;background:var(--grain);opacity:.18;pointer-events:none;mix-blend-mode:multiply}
+#menu3::backdrop{background:#0f0906aa;backdrop-filter:blur(7px)}
+#menu3 .indexhead{display:flex;align-items:center;justify-content:space-between;font-size:14px;letter-spacing:.08em;color:#78583c}
+#menu3 h2{margin:.5em 0;font-size:clamp(21px,3.2svh,31px)}
+#close3{font:27px var(--num);width:32px;height:32px}
+#chapterList3 button{border-top:1px solid #90683754;display:flex;width:100%;gap:1.3em;align-items:center;text-align:left;padding-block:clamp(9px,1.6svh,18px)}
+#chapterList3 button:hover,#menu3 button:focus-visible,#chapterList3 .now3{color:#9b3022}
+#chapterList3 button time{font:500 15px Consolas,monospace}
+#chapterList3 b{display:block;font-size:clamp(15px,2.2svh,20px)}
+#chapterList3 small{display:block;color:#6a523a;font:13px/1.6 var(--sans);padding-top:.25em}
+#chapterList3 i{margin-left:auto;font:22px var(--serif)}
+#film3{margin-top:1.7svh;width:100%;background:#1f4c41;color:#fff9e9;font:600 16px var(--serif);padding:.9em;letter-spacing:.1em}
+#menu3 #film3:hover,#menu3 #film3:focus-visible{background:#245c4c;color:white}
+#note3{display:grid;place-items:center;inset-block:10% 15%}
+.mail3,.mailer3{grid-area:1/1;position:relative;text-align:center}
+.mail3{width:min(83vw,96svh,1020px);padding:4.85svh min(6vw,6.6svh);background:linear-gradient(112deg,#fff4d8,#f3e4c1);color:#452e20;box-shadow:1px 3px 5px #151008ac,5px 16px 45px #1005008a;font-family:var(--serif);outline:1px solid #826a4b55;outline-offset:-11px}
+.mail3:after{position:absolute;content:"";height:8.7svh;aspect-ratio:.39;right:8%;top:-1.75svh;transform:rotate(11deg);background:linear-gradient(90deg,#79221a,#ad3c25 29%,#9f2616 96%,#561611);clip-path:polygon(0 0,100% 0,100% 100%,50% 79%,0 100%);box-shadow:1px 3px 4px #55201055}
+.mail3 header,.attach3{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.mail3 header{font:bold clamp(19px,3.15svh,38px) var(--serif);padding:0 9% 1.9svh 0;border-bottom:1px solid #6c513a8a}
+.mail3 header span+span,.attach3,.mailNote3{font:500 clamp(14px,1.98svh,21px) var(--sans)}
+.mail3 header span+span{color:#796753}
+.from3{padding-top:4.2svh;margin-bottom:1.1svh;color:#745e49;font-size:clamp(16px,2.55svh,29px)}
+#msg3{font:bold min(4vw,4.65svh,54px)/1.5 var(--serif);letter-spacing:.03em;margin-bottom:4.3svh}
+.attach3{border-top:1px dashed #8263429c;padding-top:2.4svh}
+.attach3 b{color:#9e3326;font-weight:500}
+#draft3{display:flex;justify-content:center;margin:1.6svh 0 2.8svh;position:relative;background:#7f60220a;border-block:1px solid #846a4b50}
+#draft3 button{flex:1;position:relative;font:500 clamp(18px,3.5svh,38px)/2.05 var(--num);color:#3c3323}
+#draft3 button:hover,#draft3 button:focus-visible{background:#dbac523d}
+#draft3 button:nth-child(5){color:#942419;font-weight:bold}
+.loop3{position:absolute;width:116%;height:110%;top:-5%;left:-8%;fill:none;stroke:#ae2412;stroke-width:2.15;stroke-linecap:round;pointer-events:none}
+#draft3 .loop3 path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .46s ease-out}
+#note3.isMarked #draft3 .loop3 path{stroke-dashoffset:0}
+.mailNote3{font-family:var(--serif);line-height:1.7;color:#6d4a34}
+.mailer3{pointer-events:none;display:grid;justify-items:center}
+.envelope3{position:relative;width:min(60vw,53svh);aspect-ratio:1.63;background:#f6e6bc;box-shadow:0 5px 15px #130b06b0,10px 30px 60px #10060090;display:grid;place-items:center;isolation:isolate;transform:rotate(-6deg)}
+.envelope3:before,.envelope3:after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,#edd8a5,#c6a774);clip-path:polygon(0 100%,50% 35%,100% 100%);z-index:-2}
+.envelope3:after{clip-path:polygon(0 0,100% 0,50% 59%);background:linear-gradient(#fceeca,#ead09d 60%);z-index:-1}
+.envelope3 span{background:#a02b15;color:#ffc58e;box-shadow:0 3px 5px #571806aa,inset 0 0 0 .48svh #992716,inset 0 0 0 .64svh #d5542c;border-radius:51% 46% 49% 44%;display:grid;place-items:center;width:17%;aspect-ratio:1;font:600 min(6vw,4svh) var(--num);transform:translateY(26%)}
+.mailer3 p{font:600 clamp(18px,3.3svh,38px) var(--serif);text-shadow:0 2px 9px #000;margin:7svh 0 0}
+
+/* 在纸背面的教学机 */
+#engine3{--amber:#ffda8d;--ice:#cce8d9;display:flex;align-items:center;flex-direction:column;top:10.8%;bottom:16.3%;text-align:center}
+#subjects3{position:relative;display:flex;justify-content:space-evenly;align-items:center;width:min(900px,78vw,113svh);height:10%;flex-shrink:0;gap:3%}
+#subjects3 button{font:500 clamp(14px,min(1.45vw,2.1svh),23px) var(--serif);display:flex;align-items:center;gap:.6em;color:#afc2ba;transition:color .5s,opacity .5s;white-space:nowrap;min-height:42px;position:relative}
+#subjects3 button:not(:last-child):after{content:"";position:absolute;background:#beccb550;width:min(2.9vw,4.5svh);height:1px;left:calc(100% + min(1.5vw,2svh))}
+#subjects3 i{font:400 .84em Consolas,monospace;color:inherit;display:grid;place-content:center;background:#0b1e19;box-shadow:0 0 0 1px #9fbcb28c;border-radius:50%;width:2em;height:2em}
+#subjects3 .done3{color:#bfdacb}
+#subjects3 .current3,#subjects3 button:hover{color:var(--amber)}
+#subjects3 .current3 i{background:var(--amber);box-shadow:0 0 17px #e3ad4e63;color:#322719}
+.lesson3{height:27%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.1svh;text-shadow:0 2px 9px #0008}
+.lesson3 h2,.pairHead3 h2{font:600 clamp(26px,min(3.9vw,5.1svh),70px)/1.43 var(--serif);margin:0;letter-spacing:.046em}
+.lesson3 p,.pairHead3 p{font:400 clamp(15px,min(1.5vw,2.25svh),26px)/1.66 var(--sans);margin:0;letter-spacing:.04em}
+.lesson3 p{color:#e3ede6}
+#circuit3{position:relative;isolation:isolate;box-shadow:inset 0 0 0 2px #bba36280,inset 0 0 0 7px #08251f,inset 0 0 0 8px #7398826e,inset 0 0 45px #031412,0 3px 0 #89784c,0 6px 0 #0f2019,0 12px 30px #050b09;border:1px solid #b59a61;border-radius:11px;background:linear-gradient(158deg,#285649,#153c34 52%,#0b2c27);width:min(87vw,122svh,1340px);height:61%;margin-top:1.5%;margin-top:1svh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#circuit3:before{content:"";position:absolute;inset:0;pointer-events:none;background:var(--grain);opacity:.28;mix-blend-mode:soft-light;z-index:-1}
+#traces3{position:absolute;width:100%;height:100%;inset:0;stroke:#d9b669;fill:none;stroke-width:1.1;opacity:.28;z-index:-1;overflow:hidden;border-radius:11px}
+#traces3 circle{stroke-width:1.4;fill:#172e28}
+.bolts3{position:absolute;inset:4.3% 1.6%;pointer-events:none}
+.bolts3 i{position:absolute;width:clamp(9px,1.9svh,23px);aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,#988052,#edd398 42%,#876e3e 44%,#4f3c2b 53%,#bea16d 55%,#766037);box-shadow:0 2px 3px #020a09,0 0 0 3px #060e0b5e}
+.bolts3 i:nth-child(odd){left:0}.bolts3 i:nth-child(even){right:0;transform:rotate(105deg)}.bolts3 i:nth-child(n+3){bottom:0}
+#board3{height:74%;width:85%;position:relative;display:flex;justify-content:center;align-items:center;flex-direction:column;--light:#f9d686}
+#board3>div{width:100%}
+#board3 button:disabled{opacity:1;color:inherit}
+.screen3{width:87%;height:16%;display:grid;place-items:center;box-shadow:inset 0 2px 4px #0009,0 1px 0 #92be974d;letter-spacing:.035em;background:#0b211fda;color:#c9f4d8;font:400 clamp(14px,min(1.38vw,2.12svh),23px)/1.58 var(--sans);padding-inline:1.65vw;border-radius:4px}
+.screen3.error3{color:#ffdd99}
+#line3{height:100%;display:flex;flex-direction:column;justify-content:space-evenly}
+.queue3{height:52%;position:relative;display:grid;align-items:center;grid-template-columns:repeat(4,1fr)}
+.wires3{inset:0;position:absolute;width:100%;height:100%}
+.wires3>path{fill:none;stroke:var(--amber);stroke-width:2.8}
+.wires3 .original3{stroke-dasharray:7 6;opacity:calc(1 - var(--drop))}
+.wires3 .join53{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--one));opacity:var(--one)}
+.wires3 .join93{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--two));opacity:var(--two)}
+.ic3,.mapper3,.ram3,.peer3{position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;border:1px solid #869c8c;background:linear-gradient(135deg,#353e3d,#152523 63%,#101e1d);color:#f8ebca;box-shadow:0 3px 0 #0c1815,0 9px 14px #02130f9c,inset 0 0 0 3px #1d2a28,inset 0 0 0 4px #a9b69f40;border-radius:6px;isolation:isolate}
+.ic3:before,.ic3:after,.mapper3:before,.mapper3:after,.ram3:before,.ram3:after{position:absolute;content:"";width:80%;height:9%;left:10%;background:repeating-linear-gradient(90deg,#847349 0 3%,#f3d695 3% 6%,#6d5835 6% 7%,transparent 7% 13.33%);z-index:-1}
+.ic3:before,.mapper3:before,.ram3:before{bottom:100%}.ic3:after,.mapper3:after,.ram3:after{top:100%}
+.ic3{width:65%;height:83%;justify-self:center;transition:filter .35s,box-shadow .35s}
+.ic3 b,.mapper3 b,.draw3 b{font:400 min(4.4vw,6.7svh,90px)/1 var(--num);display:block;position:relative}
+.ic3 span,.peer3 b,.mapper3 span,.ram3 span,.draw3 span{font:500 min(1.43vw,2.04svh,23px)/1.6 var(--serif);letter-spacing:.07em}
+#board3 .chip7{background:linear-gradient(138deg,#a17436,#764217);border-color:#fed68a;box-shadow:0 3px 0 #42260f,0 7px 19px #0009,inset 0 0 0 3px #583616,inset 0 0 0 4px #ffe8ae7d;transform:translateY(calc((-1 + var(--drop)) * 64%)) scale(calc(.72 + var(--drop)*.28));color:#fff2be}
+.ic3:not(:disabled):hover,.ic3:not(:disabled):focus-visible{filter:brightness(1.32)}
+#board3 .ic3.working{border-color:#f7d799;box-shadow:0 0 26px #f4b6578c,0 0 0 3px #ffd48b}
+#board3[data-task=ask] .queue3{transform:translateY(13%)}
+.rack3{height:25%;display:grid;align-items:center}
+.gap3,.joint3,.ticker3,.netask3{display:flex;align-items:center;justify-content:center;gap:4%;width:100%}
+.gap3 button,.netask3 button{border:1px solid #d2b577a3;border-radius:5px;line-height:1.4;padding:0 1.32em;background:linear-gradient(#2a5248,#17342e);color:#fae4b2;min-height:min(5.5svh,68px);font:500 clamp(14px,min(1.4vw,2.08svh),22px) var(--sans);box-shadow:0 2px 1px #081610}
+.gap3 button:not(:disabled):hover,.netask3 button:not(:disabled):hover{border-color:#fff1ae;background:#78623a}
+#board3:not([data-task=ask]) .gap3,#board3:not([data-task=place]) .joint3,#board3:not([data-task=run]) .ticker3,#board3:not([data-task=resend]) .netask3,#board3[data-task=resend] .receipt3{display:none}
+.joint3{font:500 min(2vw,3svh) var(--num)}
+.joint3 span:first-child{opacity:calc(.25 + var(--one)*.75)}
+.joint3 span:last-child{opacity:calc(.25 + var(--two)*.75)}
+.joint3 i{height:1px;width:12%;background:#ebd49880}
+.ticker3{gap:1%;font:500 min(1.35vw,1.9svh) var(--sans)}
+.clocklabel3{margin-right:1em;color:#d0ddce}
+.ticker3 b{width:11%;line-height:2.5;color:#a4b1a8;background:#0e251f;box-shadow:inset 0 1px 3px #020a08;transition:background .28s;border-radius:2px}
+.ticker3 .lit3{background:#afcec1;color:#173831}
+.ticker3 .lit3:nth-child(n+4){background:#7abeb2}
+.ticker3 .lit3:last-child{background:#eec47c;color:#4e3110}
+.reader3,.net3{display:flex;justify-content:center;align-items:center;height:69%}
+.draw3,.mapper3,.ram3,.peer3{height:79%;width:21%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.draw3{position:relative;background:#f2e2c0;transform:rotate(-4deg);color:#442d16;box-shadow:1px 3px 4px #0008}
+.draw3 b{font-size:min(3.6vw,5svh);padding:.08em .32em;margin:.08em 0}
+.draw3 small,.mapper3 small{font-size:min(1.35vw,1.84svh)}
+.mapper3 b{font-size:min(3vw,4.5svh);line-height:1.45;color:var(--light)}
+.mapper3{opacity:calc(.55 + var(--address)*.45)}
+.ram3>div{display:flex;flex-direction:column;width:78%;gap:.32svh}
+.ram3 .frameKey3{font:400 min(1.15vw,1.65svh)/1.45 var(--sans);border:1px solid #849e8e80;border-radius:2px}
+.ram3 .frameKey3:last-child{background:rgba(220,163,64,var(--ram));color:white}
+.bus3{width:13%;height:2px;background:#adc7ae69;position:relative;--read:var(--address)}
+.bus3:nth-child(4){--read:var(--ram)}
+.bus3 i{position:absolute;top:-2px;left:0;width:calc(var(--read)*100%);height:4px;background:#ffe6aa;box-shadow:0 0 12px #e0b163}
+.addr3,.receipt3{font:500 min(2.5vw,3.6svh)/1.7 var(--num);letter-spacing:.05em}
+.addr3 em{color:var(--amber);font-style:normal;margin-inline:.5em}
+.addr3 strong{opacity:var(--sum);color:var(--amber)}
+.peer3{width:19%;height:85%;padding:1.5%}
+.peer3 svg{width:66%;height:65%;stroke:currentColor;fill:none;stroke-width:2.65;stroke-linejoin:round;stroke-linecap:round;margin-bottom:.6svh}
+.peer3.delivered3{color:#b4f7c7;box-shadow:0 0 16px #84dfb357}
+.lane3{width:19%;height:2px;background:#b6cfa9a6;position:relative}
+.lane3 i{position:absolute;left:calc(var(--net)*100% - .65em);top:-.35em;width:1.3em;height:.7em;border-radius:3px;box-shadow:0 0 13px #fbd886;background:#ffdc8a;font-size:min(1.65vw,2.75svh)}
+.lane3.ack3 i{background:#aff0ca;box-shadow:0 0 10px #7df1a2}
+.lane3.lost3 i{background:#ed8758;transform:rotate(32deg);box-shadow:0 0 12px #ee5c33}
+.lane3.lost3 i:after{content:"×";color:#ffb18a;position:absolute;top:100%;left:88%;transform:rotate(-32deg)}
+.lane3 small{position:absolute;bottom:.85em;left:0;right:0;font:400 min(1.55vw,2.28svh) var(--sans)}
+.muted3 i{opacity:0}
+.receipt3,.netask3{height:23%}
+.receipt3{font:500 min(1.8vw,2.42svh)/1.8 var(--serif);color:var(--amber);padding-top:.7svh}
+
+/* 两张桌子，两套换书规则 */
+#pair3{inset:10% 0 16%;text-align:center;display:flex;align-items:center;flex-direction:column;justify-content:space-between;--mw:min(10vw,13.2svh,168px)}
+.pairHead3{width:95%;height:29%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-shadow:0 2px 5px #190a08,0 2px 12px #0c040467}
+#pairOver3{letter-spacing:.16em;font:500 clamp(13px,1.9svh,20px) var(--serif);color:#ffdfaa;display:flex;align-items:center;gap:1em}
+#pairOver3:before,#pairOver3:after{content:"";width:4em;height:1px;background:#e8c68d9c}
+.pairHead3 h2{margin:.9svh auto 1.05svh;font-size:min(3.68vw,4.69svh,62px)}
+.pairHead3 p{font-size:min(1.65vw,2.06svh,24px)}
+#pairHint3 strong{position:relative;color:#ffe3ac;font-family:var(--num);font-size:1.25em;margin-inline:.32em}
+#pairHint3 .loop3{height:157%;width:149%;left:-24%;top:-25%;stroke:#f08563}
+.twin3{position:relative;width:min(91vw,132svh,1660px);height:51%;display:flex;justify-content:space-between}
+.tray3{width:48%;position:relative;display:flex;align-items:center;flex-direction:column;justify-content:space-between}
+.twin3:before{content:"";background:linear-gradient(transparent,#c49a61 30%,#c49a61 70%,transparent);height:87%;width:1px;position:absolute;top:6%;left:50%}
+.placard3{position:relative;width:89%;height:18%;display:flex;align-items:center;justify-content:space-between;padding-inline:4%;color:#392718;box-shadow:0 2px 4px #10080788,3px 6px 9px #21140c6b;background:linear-gradient(115deg,#ffefd0,#f5e3ba);transform:rotate(-1deg)}
+#fifo3 .placard3{transform:rotate(1deg);background:linear-gradient(115deg,#fbebc8,#e8d7af)}
+.placard3 h3{font:700 min(2vw,2.55svh,28px)/1.3 var(--serif);margin:0;color:#124037}
+#fifo3 h3{color:#832b22}
+.placard3 span{font:500 min(1.32vw,1.95svh,22px) var(--serif)}
+.minis3{display:flex;justify-content:space-between;width:85%;padding-bottom:2.6svh}
+.mini3{position:relative;--bw:var(--mw);width:var(--bw);height:calc(1.37 * var(--bw))}
+.mini3 .object{position:absolute;inset:0;perspective:750px;transform:rotate(var(--twist))}
+.mini3 .cover{transform-style:preserve-3d}
+.mini3 .frame,.mini3 .tag,.mini3 .paperturn,.mini3 .inside,.mini3 .flipside{display:none}
+.mini3 .shadow{box-shadow:2px 3px 5px #0b0301c9,7px 13px 15px #0a010074}
+.mini3.focus3 .object{translate:0 -3%;outline:1px solid #ffe3a0;outline-offset:.55svh;border-radius:4%}
+.mini3.focus3:after{content:"";width:1.1svh;height:1.1svh;background:#ffda8d;transform:rotate(45deg);position:absolute;top:108%;left:47%;box-shadow:0 0 8px #e7be7eaa}
+.deskinfo3{width:88%;display:flex;justify-content:space-between;align-items:center;font:400 min(1.44vw,2.02svh,22px)/1.5 var(--sans);text-shadow:0 2px 6px #1c0500}
+.deskinfo3 b{font:600 min(1.64vw,2.34svh,26px) var(--serif);color:#ffdc99}
+#links3{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;stroke:#ffdc94;stroke-width:1;fill:none;opacity:.7}
+#links3 circle{fill:#ffeda5}
+#rule3{height:12%;width:min(80vw,101svh,1190px);position:relative;display:flex;align-items:center;box-shadow:2px 4px 5px #16080280;gap:2%;color:#3c2d16;background:#f7eacd;padding-inline:3%}
+#step3{font:600 min(1.53vw,2.25svh,26px) var(--serif);border-right:1px solid #b89a66;padding-right:3%;min-width:5em}
+#pencil3{flex:1;height:100%;position:relative}
+#marks3{display:flex;align-items:center;height:100%}
+#marks3 span{flex:1;font:400 min(2.3vw,3.45svh,40px) var(--num)}
+#marks3 .on3{color:#a02d1c;font-weight:bold;position:relative}
+#marks3 .on3:before{position:absolute;inset:-.09em 6%;content:"";border:2px solid #ab2419;border-radius:50% 45% 49% 51%;transform:rotate(-18deg)}
+#marks3 .past3{color:#765f49}
+#browse3{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:ew-resize;z-index:1;touch-action:pan-y}
+#pencil3:focus-within{outline:2px solid #bc8743;outline-offset:2px}
+.pencil3{position:absolute;pointer-events:none;top:78%;left:var(--pos);transform-origin:50% 0;transform:rotate(39deg);width:clamp(7px,1.35svh,17px);height:6.15svh;translate:-50% 0;filter:drop-shadow(2px 3px 2px #26170e7a)}
+.pencil3:before{position:absolute;content:"";inset:0;background:linear-gradient(#3e2820 0 9%,#e0ac73 9% 30%,transparent 30% 80%,#dbb76d 80% 87%,#48170e 88%),linear-gradient(to right,#7d150e,#cc4834 26% 58%,#852017 58%);clip-path:polygon(50% 0,100% 30%,100% 100%,0 100%,0 30%)}
+#room[data-view=pair] #cue{font-size:clamp(12px,1.8svh,22px)}
+#room[data-view=pair] #action{top:86.1%}
+@media(min-aspect-ratio:8/5){.twin3{width:min(132svh,1750px)}}
+
+/* 纵向时两张书桌上下排，同一支铅笔仍可左右滑动。 */
+@media (max-aspect-ratio: 1/1){
+ #subjects3{width:91vw;gap:1%}
+ #subjects3 button:not(:last-child):after{display:none}
+ #engine3{top:11%;bottom:18.8%}
+ #circuit3{width:91vw}
+ #board3{width:90%}
+ .lesson3{width:90vw}
+ .lesson3 h2{font-size:4.6vw}
+ .lesson3 p,.screen3{font-size:clamp(14px,2.35vw,21px);text-wrap:balance}
+ .screen3{width:89%}
+ .ic3{width:71%;height:min(16vw,12svh)}
+ .ic3 b{font-size:6.3vw}
+ .ic3 span,.peer3 b,.mapper3 span,.ram3 span,.draw3 span,.draw3 small,.mapper3 small{font-size:2.15vw}
+ .ticker3{font-size:1.98vw}
+ .joint3,.addr3{font-size:4.4vw}
+ .reader3,.net3{height:63%}
+ .draw3,.mapper3,.ram3{width:26%;height:min(21vw,15svh)}
+ .ram3 .frameKey3{font-size:1.8vw}
+ .mapper3 b{font-size:4vw}
+ .draw3 b{font-size:5vw}
+ .peer3{width:24%;height:min(21vw,15svh)}
+ .lane3{width:14%}
+ .lane3 small{font-size:2.24vw}
+ .receipt3{font-size:2.9vw}
+ #room:is([data-view=letter],[data-view=engine],[data-view=paper],[data-view=pair]) #action{top:82.8%}
+ .mail3{width:87vw}
+ #msg3{font-size:5vw}
+ #pair3{inset-block:10% 19.5%}
+ .pairHead3 h2{font-size:4vw}
+ .pairHead3 p{font-size:2.16vw}
+ #step3,.deskinfo3 span,.placard3 span{font-size:1.95vw}
+ .deskinfo3 b,.placard3 h3{font-size:2.35vw}
+ .deskinfo3,.placard3{width:99%}
+ .minis3{width:93%}
+ #rule3{width:88vw}
+ #marks3 span{font-size:3.6vw}
+}
+@media(max-width:630px) and (orientation:portrait){
+ #room[data-mode=idle] #action{gap:4.7vw;flex-direction:column;top:76.6%;gap:1.25svh}
+ #room[data-mode=idle] #opt{font:500 14px var(--serif);min-height:34px}
+ #room:is([data-view=letter],[data-view=engine],[data-view=paper],[data-view=pair]) #action{top:82%;gap:6vw}
+ #room:is([data-view=letter],[data-view=engine],[data-view=paper],[data-view=pair]) .primary{min-height:42px;font-size:15px;padding-inline:1.45em}
+ .top .tools{gap:2px}
+ .mail3{width:91vw;padding:4.3svh 5.7vw}
+ .mail3 header{font-size:4.95vw}
+ .mail3 header span+span,.attach3,.mailNote3{font-size:clamp(12px,3.5vw,16px)}
+ .mail3:after{height:6svh;right:7.4%}
+ .mail3 .from3{font-size:4vw}
+ #msg3{font-size:5.45vw}
+ #draft3 button{font-size:5vw;line-height:2.3}
+ .mailNote3{min-height:3.4em;text-wrap:balance}
+ #engine3{top:10.6%;bottom:20.4%}
+ #subjects3{height:11%;width:97vw;gap:0;justify-content:space-evenly}
+ #subjects3 button{font-size:clamp(11px,3.05vw,17px);flex-direction:column;gap:.78em;min-height:0}
+ #subjects3 i{font-size:1em}
+ .lesson3{height:30%;gap:1svh;width:95vw}
+ .lesson3 h2{font-size:5.85vw;letter-spacing:.01em;text-wrap:balance}
+ .lesson3 p,.screen3{font-size:clamp(13px,3.6vw,18px);line-height:1.72}
+ .lesson3 p{max-width:91%;letter-spacing:0}
+ #circuit3{width:94vw;height:57%;margin-top:0}
+ .bolts3{inset:4.5% 3.3%}
+ #board3{height:67%;width:93%}
+ #line3{height:92%}
+ .screen3{height:24%;width:88%;padding:0 3vw;letter-spacing:0}
+ .gap3,.netask3{gap:2.5vw}
+ .gap3 button,.netask3 button{min-height:clamp(34px,5.25svh,55px);font-size:3.32vw;padding:0 2.75vw}
+ .netask3 button{font-size:3.55vw}
+ #board3 .ic3{width:73%;height:min(21vw,10svh)}
+ .ic3 b{font-size:8.6vw}
+ .ic3 span,.peer3 b,.mapper3 span,.ram3 span,.draw3 span{font-size:3.1vw;letter-spacing:0}
+ .ticker3{font-size:2.96vw}
+ .clocklabel3{margin-right:.5em;font-size:2.73vw}
+ .reader3,.net3{height:67%}
+ .peer3{width:24%;height:min(24vw,12.3svh)}
+ .draw3,.mapper3,.ram3{width:27.5%;height:min(26vw,12.65svh)}
+ .draw3 small,.mapper3 small{font-size:2.72vw}
+ .mapper3 b{font-size:5.9vw}
+ .ram3 .frameKey3{font-size:2.44vw}
+ .ram3 span{font-size:2.85vw}
+ .ram3>div{width:80%;gap:.18svh}
+ .bus3{width:8%}
+ .draw3 b{font-size:7.6vw}
+ .joint3,.addr3{font-size:5.5vw}
+ .lane3 small{font-size:3.05vw;white-space:nowrap}
+ .lane3 i{font-size:2.9vw}
+ .receipt3{height:auto;font-size:4vw}
+ #pair3{inset-block:9% 20.8%;--mw:min(16vw,7.2svh)}
+ #pairOver3{font-size:clamp(11px,2.93vw,16px);letter-spacing:.09em}
+ .pairHead3{height:24%;width:97%}
+ .pairHead3 h2{font-size:min(5.36vw,3.2svh);letter-spacing:.005em;margin-block:.8svh .7svh}
+ .pairHead3 p{width:92%;font-size:clamp(12px,3.37vw,17px);line-height:1.6;letter-spacing:.01em;text-wrap:balance}
+ .twin3{height:61%;width:93%;flex-direction:column}
+ .twin3:before,#links3{display:none}
+ .tray3{width:100%;height:47%;display:grid;grid-template-columns:32% 65%;grid-template-rows:67% 33%;align-items:center;justify-content:space-between;padding-top:1svh;background:#28180d73;border-top:1px solid #bb925466;box-shadow:0 2px 4px #29150966}
+ .placard3{grid-column:1;grid-row:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.45svh;width:97%;height:83%;transform:rotate(-2deg)}
+ .placard3 h3{font-size:min(4.2vw,2.4svh)}
+ .placard3 span{font-size:min(2.75vw,1.65svh);max-width:7em;line-height:1.4}
+ .minis3{grid-column:2;grid-row:1;width:93%;padding:0;margin-inline:auto}
+ .deskinfo3{grid-column:1/3;width:100%;padding-inline:4%;justify-content:space-between;align-self:center}
+ .deskinfo3 span{font-size:clamp(12px,3.5vw,17px)}
+ .deskinfo3 b{font-size:clamp(13px,3.65vw,18px)}
+ .mini3.focus3 .object{outline-offset:3px}
+ .mini3.focus3:after{display:none}
+ #rule3{height:9.5%;width:94vw;padding:0 3vw}
+ #step3{font-size:3.23vw}
+ #marks3 span{font-size:4.4vw}
+ #marks3 .on3:before{border-width:1.5px;inset:-.07em -.03em}
+ .pencil3{height:4.4svh;top:79%}
+ #room[data-view=pair] #cue{font-size:3.25vw;letter-spacing:0}
+ #chapterList3 button{gap:.8em}
+ #chapterList3 small{font-size:12px}
+}
+@media(max-width:630px) and (orientation:portrait) and (min-aspect-ratio:29/50){
+ #room[data-mode=idle] #action{top:80%;gap:.6svh}
+ #room[data-mode=idle] #begin{min-height:6.95svh}
+ #engine3{top:12%}
+ #subjects3 button{gap:.35em;font-size:min(3.15vw,2svh)}
+ .lesson3 h2{font-size:3.65svh}
+ .lesson3 p,.screen3{font-size:2.2svh;line-height:1.45}
+ .gap3 button,.netask3 button{font-size:2svh;min-height:5.4svh}
+ .ic3 b{font-size:4.55svh}
+ .ic3 span,.peer3 b,.mapper3 span,.ram3 span,.draw3 span{font-size:1.94svh}
+ .ram3 .frameKey3{font-size:1.49svh}
+ .mapper3 b,.addr3,.joint3,.draw3 b{font-size:3.2svh}
+ .receipt3{font-size:2.6svh}
+ .draw3 small,.mapper3 small{font-size:1.85svh}
+ .pairHead3 p{font-size:2.06svh}
+ .pairHead3 h2{margin-block:.55svh}
+ .deskinfo3 span,.deskinfo3 b{font-size:2.05svh}
+ .pencil3{height:3.7svh}
+}
+@media(max-height:580px) and (orientation:landscape){
+ .top{top:1.6svh}
+ #room:is([data-view=letter],[data-view=engine],[data-view=paper],[data-view=pair]) #action{top:82%;gap:3vw;min-height:8svh}
+ #room:is([data-view=letter],[data-view=engine],[data-view=paper],[data-view=pair]) .primary{font-size:3.5svh;min-height:8svh}
+ #room[data-view=pair] #cue,.textbtn{font-size:3.3svh}
+ #room[data-mode=idle] #opt{min-height:8svh}
+ #engine3{top:8%;bottom:20%}
+ #subjects3{height:11%;width:min(134svh,78vw)}
+ #subjects3 button{font-size:3.05svh;min-height:auto}
+ #subjects3 button:not(:last-child):after{display:none}
+ .lesson3{height:28%}
+ .lesson3 h2,.pairHead3 h2{font-size:4.85svh}
+ .lesson3 p,.screen3,.pairHead3 p{font-size:3.2svh}
+ #circuit3{margin-top:0;width:min(152svh,92vw)}
+ .bolts3 i{width:1.5svh}
+ #board3{height:73%}
+ .ic3 b{font-size:5.9svh}
+ .ic3 span,.peer3 b,.mapper3 span,.ram3 span,.draw3 span,.draw3 small,.mapper3 small{font-size:2.71svh;line-height:1.4}
+ .ram3 .frameKey3{font-size:2.08svh;line-height:1.2}
+ .gap3 button,.netask3 button{font-size:3.1svh;min-height:6.1svh}
+ .ticker3{font-size:2.7svh}.ticker3 b{line-height:2}
+ .receipt3{font-size:3.3svh}.lane3 small{font-size:2.9svh}
+ .mail3{width:min(120svh,87vw);padding:4.3svh 8svh}
+ .mail3 header{font-size:4svh}
+ .mail3 header span+span,.attach3,.mailNote3{font-size:3svh}
+ .from3{font-size:3.5svh;padding-top:2.3svh}
+ #draft3 button{font-size:4.2svh}
+ #msg3{font-size:5svh;margin-bottom:2.5svh}
+ #pair3{inset-block:9% 21%;--mw:11.95svh}
+ #pairOver3{font-size:2.75svh}
+ .pairHead3 h2{margin-block:.2svh}
+ .placard3 h3,.deskinfo3 b{font-size:3svh}
+ .placard3 span,.deskinfo3 span{font-size:2.66svh}
+ #step3{font-size:2.95svh}
+ #marks3 span{font-size:4.25svh}
+ .pencil3{height:5.2svh}
+ #marks3 .on3:before{inset:-.05em 20%;border-width:1.4px}
+ #menu3 h2,#chapterList3 small{display:none}
+ #menu3{padding:3svh 5vw}
+ #menu3 .indexhead{height:10svh}
+ #chapterList3 button{padding-block:1.9svh;font-size:3svh}
+ #chapterList3 button b,#chapterList3 button time,#chapterList3 button i{font-size:3.7svh}
+ #film3{padding:.5em;font-size:3.6svh}
+}
+@media(prefers-reduced-motion:reduce){.pencil3{transition:none}.mini3 *{animation:none!important}}
+
+.guess3 .ticker3 b:not(.lit3){color:transparent;position:relative}
+.guess3 .ticker3 b:not(.lit3):after{content:"·";position:absolute;inset:0;color:#bac8a9}
+#room[data-mode=wait][data-view=engine] #major{border:0;background:none;color:#e4d8bc;font:400 clamp(13px,1.85svh,17px) var(--sans);padding-inline:0;box-shadow:none;letter-spacing:0}
+#room[data-mode=wait][data-view=engine] #major:hover{color:white;text-decoration:underline;text-underline-offset:5px}
+#pairHint3 .loop3{width:144%;height:164%;top:-32%;left:-21%}
+#pairHint3 .loop3 path{transform:translate(-6px,6px) scale(1.26,.77);stroke-width:1.85}
+#pairHint3 strong{display:inline-block}
+#browse3{appearance:none;background:none}
+#browse3::-webkit-slider-thumb{appearance:none;width:calc(100% / 13);height:100%;background:transparent}
+#browse3::-moz-range-thumb{width:calc(100% / 13);height:100%;background:transparent;border:0}
+#marks3 .on3:before{aspect-ratio:1;height:1.34em;width:auto;inset:50% auto auto 50%;transform:translate(-50%,-50%) rotate(-14deg)}
+#room:not([data-mode=idle]) #cue{max-width:94%;text-align:center}
+#room[data-view=pair] .pencil3{height:min(4.25svh,5vw)}
+@media(max-width:630px) and (orientation:portrait){#marks3 .on3:before{height:1.06em}
+#room[data-view=pair] .pencil3{height:4.1svh}
+#pairHint3 .loop3 path{transform:translate(-6px,10px) scale(1.26,.6);stroke-width:2.45}
+#room[data-mode=idle] #opt{font-size:clamp(13px,3.55vw,16px)}}
+@media(max-height:580px) and (orientation:landscape){
+ #room[data-mode=wait][data-view=engine] #major{font-size:3.3svh}
+ #marks3 .on3:before{height:1.04em}
+}
+
+.frameKey3{display:block;transition:background .18s}
+.ram3 .frameKey3:not(:disabled){background:#325347;border-color:#94a987;color:#ffefbf}
+.ram3 .frameKey3:not(:disabled):hover,.ram3 .frameKey3:focus-visible{background:#755324;border-color:#f6dfa2}
+.aFrame3{color:#ffe2a5}
+#board3 .mapper3,#board3 .ram3{height:88%}
+#board3 .ram3>div{width:86%}
+#board3 .ram3 .frameKey3{line-height:1.71}
+#room[data-view=engine] #sub3{text-wrap:balance}
+#room[data-view=engine] .lesson3{width:min(92vw,128svh)}
+#room[data-view=engine] .lesson3 h2{max-width:100%}
+#room[data-view=pair] .pairHead3 strong{margin-inline:.5em}
+@media (max-width:630px) and (orientation:portrait){
+ #board3 .mapper3,#board3 .ram3{height:88%}
+ .reader3{height:77%}
+ .ram3 .frameKey3{font-size:clamp(11px,2.8vw,16px)}
+ .ram3 span{font-size:clamp(11px,2.95vw,16px)}
+ #board3 .ram3 .frameKey3{line-height:1.87}
+ #room[data-view=engine] .lesson3{width:97%}
+ #room[data-view=engine] #sub3{font-size:clamp(12px,min(3.6vw,2.15svh),18px)}
+ #room[data-view=engine] .lesson3 h2{font-size:min(5.5vw,3.55svh)}
+}
+@media(max-width:630px) and (orientation:portrait) and (min-aspect-ratio:29/50){
+ #board3 .ram3 .frameKey3{line-height:1.46;font-size:1.78svh}
+ .ram3 span{font-size:1.76svh}
+ .mail3{padding-block:3svh}
+ .mail3 header{font-size:3.45svh}
+ .mail3 header span+span,.attach3,.mailNote3{font-size:2.18svh}
+ .mail3 .from3{font-size:3.08svh;padding-top:2.55svh}
+ #msg3{font-size:4svh;margin-bottom:3svh}
+ #draft3 button{font-size:3.76svh}
+}
+@media(max-height:580px) and (orientation:landscape){
+ #board3 .ram3 .frameKey3{line-height:1.32}
+ #room[data-view=engine] .lesson3{width:96vw}
+ #room[data-view=engine] #sub3{font-size:min(1.95vw,3.1svh)}
+ .pairHead3 h2{line-height:1.24}
+ .pairHead3 p{line-height:1.45}
+}
+
+#paper3{display:grid;place-items:center;color:#35291e;font-family:var(--serif);z-index:2;pointer-events:none}
+#paper3 .p3-paper{container-type:size;position:relative;width:min(90%,111svh,1160px);height:min(94%,85vw,770px);background:linear-gradient(111deg,#fff6dc,#f8edcf 48%,#ecddb9);transform:rotate(-.55deg);box-shadow:0 1px 1px #50391d,2px 3px #dac9a7,2px 4px 2px #674827,3px 6px #cdb991,2px 8px 4px #160905a6,5px 22px 42px #100600ab,inset 0 0 32px #9f75451e;pointer-events:auto}
+#paper3 .p3-paper:after,#paper3 .p3-paper:before{content:"";position:absolute;inset:0;pointer-events:none}
+#paper3 .p3-paper:before{background:var(--grain);mix-blend-mode:multiply;opacity:.25}
+#paper3 .p3-paper:after{background:linear-gradient(89.7deg,transparent 47%,#84694709 49.5%,#59442510 49.93%,#fffeea40 50.18%,transparent 52%);inset:1.45cqh;border:1px solid #805a342e}
+#paper3 .p3-paper>div{--base:min(2.34cqw,3.6cqh);font-size:var(--base);position:absolute;left:6%;right:6%}
+#paper3 .p3-meta,#paper3 .p3-head,#paper3 .p3-tail,#paper3 .p3-nav,#paper3 .p3-state{display:flex;align-items:center;justify-content:space-between}
+#paper3 .p3-meta{top:4%;height:9%;border-bottom:2px solid #3e3126;font-weight:600;white-space:nowrap}
+#paper3 .p3-meta span{font-size:.95em}
+#paper3 .p3-meta b{font:700 1.74em/1 var(--num);vertical-align:-.07em;letter-spacing:.035em}
+#paper3 .p3-main,#paper3 .p3-detail{top:13%;bottom:4.5%}
+#paper3 .p3-main{display:grid;grid-template-rows:18% 10% 37% 12% 10% 13%}
+#paper3 h2{font:700 1.62em/1.4 var(--serif);letter-spacing:.09em;text-align:center;align-self:center;margin:0}
+#paper3 .p3-head strong{font-weight:700;font-size:1.05em}
+#paper3 .p3-head span{font-size:.9em}
+#paper3 .p3-mc,#paper3 .p3-long{display:grid;grid-template-columns:repeat(10,1fr);font:400 min(3cqw,4.65cqh)/1 var(--num);font-variant-numeric:tabular-nums}
+#paper3 .p3-mc{grid-template-rows:repeat(4,1fr)}
+#paper3 .p3-long{grid-template-columns:repeat(7,1fr)}
+#paper3 .p3-mc>*,#paper3 .p3-long>*{display:grid;place-items:center;position:relative;border:1px solid #7a654790;margin:0 -1px -1px 0}
+#paper3 .p3-long>*{border-color:#725635a1;background:linear-gradient(#5a482109,#74542509)}
+#paper3 .p3-q26,#paper3 .p3-q43{z-index:1;font-weight:700;color:#a12d20}
+#paper3 .p3-ring{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-5deg);width:min(7cqw,10.2cqh);height:auto;pointer-events:none;overflow:visible}
+#paper3 .p3-ring path{stroke:#b42b1d;stroke-width:2.1;stroke-linecap:round;fill:none;stroke-dasharray:1}
+#paper3 .p3-q43:after{content:"";position:absolute;bottom:12%;left:33%;right:33%;height:2px;transform:rotate(-4deg);background:#a52f1d;clip-path:polygon(0 40%,97% 0,100% 70%,5% 100%)}
+#paper3 button:focus-visible{outline:2px solid var(--pencil);outline-offset:-2px}
+#paper3 button:hover{background-color:#cf93382b}
+#paper3 .p3-tail{font-size:.92em;line-height:1.4;padding-top:1.4cqh}
+#paper3 .p3-tail b,#paper3 .p3-detail p b,#paper3 .p3-detail .p3-answer b,#paper3 .p3-state b{color:#a42c1c}
+#paper3 .p3-tail div{display:flex;gap:2.8cqw}
+#paper3 .p3-tail button,#paper3 .p3-return{color:#913323;text-decoration:underline;text-underline-offset:.32em;padding:.55em .12em;font-weight:600;white-space:nowrap}
+#paper3 .p3-detail{display:grid;grid-template-rows:15% 85%}
+#paper3 .p3-nav{font-size:.96em}
+#paper3 .p3-replay,#paper3 .p3-array{display:flex;flex-direction:column;justify-content:space-evenly;min-height:0}
+#paper3 .p3-detail h2{letter-spacing:.035em;font-size:1.54em}
+#paper3 p{font:500 1.04em/1.65 var(--serif);margin:0}
+#paper3 .p3-strip{display:grid;grid-template-columns:repeat(13,1fr);height:17%;font:400 1.38em/1 var(--num)}
+#paper3 .p3-strip button{position:relative;border:1px solid #73573480;margin-right:-1px;padding-bottom:.35em}
+#paper3 .p3-miss:after{content:"";position:absolute;left:50%;bottom:12%;width:.25em;aspect-ratio:1;border-radius:50%;background:var(--pencil);transform:translateX(-50%)}
+#paper3 .p3-strip button[aria-pressed=true]{background-color:#edce87;box-shadow:inset 0 -2px var(--pencil)}
+#paper3 small{font:400 .8em/1.4 var(--sans);color:#69563d}
+#paper3 .p3-state{padding-top:1.2cqh;margin-top:.5cqh;border-top:1px solid #61492852;color:#254338;font-weight:700}
+#paper3 .p3-answer{font-weight:700;font-size:1.15em;text-align:center}
+#paper3 .p3-align{display:flex;align-self:center;font-size:.99em}
+#paper3 .p3-align button{border:1px solid #875e39;padding:.48em 1.25em;margin-right:-1px}
+#paper3 .p3-align button[aria-pressed=true]{background:#365449;color:#fff6df;border-color:#365449}
+#paper3 .p3-pages{position:relative;display:grid;grid-template-columns:repeat(3,1fr);height:27%;text-align:center;align-items:stretch;font-size:.93em}
+#paper3 .p3-pages>div{display:flex;flex-direction:column;justify-content:space-between;border-inline:1px dashed #61482899;margin-right:-1px}
+#paper3 .p3-pages>div b{font:700 1.13em/1.2 var(--num)}
+#paper3 .p3-pages i,#paper3 .p3-pages em{position:absolute;top:34%;height:32%;box-shadow:inset 0 1px #634f3370,inset 0 -1px #634f3370}
+#paper3 .p3-pages i{left:0;width:calc(100% * 2 / 3);background:repeating-linear-gradient(90deg,#40645685 0 1px,transparent 1px 6.25%),linear-gradient(#739680,#527360);transition:transform .44s}
+#paper3 .p3-pages em{left:calc(100% * 2 / 3);width:calc(100% / 384);background:#c3301d;transform-origin:left;transform:scaleX(0);transition:transform .44s}
+#paper3 .p3-pages .p3-ring{left:66.8%;opacity:0;transition:opacity .22s}
+#paper3 .p3-shift i{transform:translateX(calc(100% / 256))}
+#paper3 .p3-shift em{transform:scaleX(1)}
+#paper3 .p3-shift .p3-ring{opacity:1;transition-delay:.35s}
+#paper3 .p3-shift .p3-pages>div:nth-child(3) b{color:var(--pencil)}
+#paper3 .p3-explain{min-height:3.25em}
+@media(max-aspect-ratio:1/1){
+ #paper3 .p3-paper{width:92%;height:min(91%,139vw)}
+ #paper3 .p3-paper>div{left:5%;right:5%;--base:min(3.94cqw,3.52cqh)}
+ #paper3 .p3-meta span{font-size:.87em}
+ #paper3 .p3-meta b{font-size:1.42em}
+ #paper3 .p3-main{grid-template-rows:15% 10% 36% 11% 10% 18%}
+ #paper3 h2{font-size:1.38em;letter-spacing:.025em}
+ #paper3 .p3-head strong{font-size:.98em}
+ #paper3 .p3-head span{font-size:.83em}
+ #paper3 .p3-mc,#paper3 .p3-long{font-size:min(5.2cqw,4.25cqh)}
+ #paper3 .p3-tail{flex-direction:column;justify-content:center;font-size:1em}
+ #paper3 .p3-tail div{gap:10cqw}
+ #paper3 .p3-ring{width:min(10cqw,9cqh)}
+ #paper3 .p3-detail h2{font-size:1.33em;letter-spacing:0}
+ #paper3 .p3-nav b{font-size:.89em}
+ #paper3 .p3-detail p{font-size:1em;line-height:1.55}
+ #paper3 .p3-detail .p3-reason{min-height:3.1em}
+ #paper3 .p3-strip{height:14%}
+ #paper3 .p3-align button{padding:.6em 1em}
+ #paper3 .p3-pages{height:24%}
+}
+@media(max-height:580px) and (orientation:landscape){
+ #paper3 .p3-paper{width:min(90%,149svh);height:91%;transform:translateY(-1%) rotate(-.4deg)}
+ #paper3 .p3-paper>div{--base:min(2.55cqw,4.65cqh);left:5%;right:5%}
+ #paper3 .p3-main{grid-template-rows:17% 10% 36% 12% 11% 14%}
+ #paper3 .p3-head span,#paper3 .p3-tail,#paper3 .p3-meta span{font-size:.99em}
+ #paper3 .p3-mc,#paper3 .p3-long{font-size:5.45cqh}
+ #paper3 .p3-tail button,#paper3 .p3-return{padding:.27em .12em}
+ #paper3 h2{font-size:1.38em}
+ #paper3 .p3-detail h2{font-size:1.28em}
+ #paper3 .p3-detail p{font-size:.965em;line-height:1.35}
+ #paper3 .p3-explain{min-height:2.7em}
+ #paper3 .p3-pages{height:29%}
+ #paper3 .p3-align button{padding:.3em 1.2em}
+}
+
 </style>
 </head>
 <body>
@@ -322,6 +839,7 @@ svg{display:block;overflow:visible;flex-shrink:0}
 <header class="top">
 <div class="brand"><strong>408</strong><span>两分的背面</span></div>
 <div class="tools">
+<button id="chap" class="util" title="章节" aria-label="章节" aria-haspopup="dialog"><svg class="i" viewBox="0 0 24 24"><path d="M9 5h12M9 12h12M9 19h12M3 5h1M3 12h1M3 19h1"/></svg><span>章节</span></button>
 <button id="reset" class="util" title="从头开始" aria-label="从头开始"><svg class="i"><use href="#redo"/></svg><span>重来</span></button>
 <button id="sound" aria-label="开启音效" aria-pressed="false" class="util" title="开启音效"><svg class="i off"><use href="#mute"/></svg><svg class="i on"><use href="#speaker"/></svg><span>音效</span></button>
 </div>
@@ -355,6 +873,53 @@ svg{display:block;overflow:visible;flex-shrink:0}
 </article>
 </section>
 <div id="collect" hidden aria-hidden="true"></div>
+<section class="stage3" id="note3" hidden>
+  <div class="mail3">
+    <header><span>致　老同桌</span><span>自习室　·　模拟消息</span></header>
+    <div class="from3">“咦，我的 1 号还在桌上。”</div>
+    <div id="msg3" aria-live="polite">第 5 步，你拿走了哪本？</div>
+    <div class="attach3"><span>附　我的取书单</span><b id="marked3">圈出第 5 步</b></div>
+    <div id="draft3" aria-label="圈出取书单上的第 5 步"></div>
+    <div class="mailNote3" id="mailNote3"></div>
+  </div>
+  <div class="mailer3" aria-hidden="true">
+    <div class="envelope3"><span>5</span></div>
+    <p>把这一瞬间，放慢来看。</p>
+  </div>
+</section>
+<section class="stage3" id="engine3" hidden>
+  <nav id="subjects3" aria-label="这条消息经过的四门课"></nav>
+  <div class="lesson3" aria-live="polite"><h2 id="h3"></h2><p id="sub3"></p></div>
+  <div id="circuit3">
+    <svg id="traces3" viewBox="0 0 1000 360" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="bolts3" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div id="board3"></div>
+    <div class="screen3" id="screen3" aria-live="polite"></div>
+  </div>
+</section>
+<section id="paper3" class="stage3" hidden aria-label="2025 年 408 试卷全貌"></section>
+<section id="pair3" class="stage3" hidden>
+  <div class="pairHead3" aria-live="polite"><span id="pairOver3"></span><h2 id="pairTitle3"></h2><p id="pairHint3"></p></div>
+  <div class="twin3">
+    <section class="tray3" id="lru3"></section><section class="tray3" id="fifo3"></section>
+    <svg id="links3" preserveAspectRatio="none" aria-hidden="true"></svg>
+  </div>
+  <div id="rule3">
+    <span id="step3"></span>
+    <div id="pencil3">
+      <div id="marks3"></div>
+      <input id="browse3" type="range" min="1" max="13" value="5" aria-label="同步翻看两份草稿">
+      <i class="pencil3"></i>
+    </div>
+  </div>
+</section>
+<dialog id="menu3" aria-label="章节选择">
+  <div class="indexhead"><span>408　两分的背面</span><button id="close3" aria-label="关闭章节">×</button></div>
+  <h2>从哪里开始？</h2>
+  <div id="chapterList3"></div>
+  <button id="film3">连续演示三分钟</button>
+</dialog>
+
 <section id="action">
 <button class="primary" id="begin"><svg class="i"><use href="#play"/></svg>开始翻书</button>
 <span id="cue" hidden></span>
@@ -365,8 +930,8 @@ svg{display:block;overflow:visible;flex-shrink:0}
 <button id="toggle" aria-label="暂停" title="暂停"><svg class="i"><use href="#pause"/></svg></button>
 <button id="prev" aria-label="上一步" title="上一步"><svg class="i"><use href="#back"/></svg></button>
 <button id="skip" aria-label="下一步" title="下一步"><svg class="i"><use href="#next"/></svg></button>
-<div id="track"><div id="fill"></div><input type="range" min="0" max="70" step="0.1" value="0" aria-label="播放位置"></div>
-<output id="duration">00:00 / 01:10</output>
+<div id="track"><div id="fill"></div><input type="range" min="0" max="180" step="0.1" value="0" aria-label="播放位置"></div>
+<output id="duration">00:00 / 03:00</output>
 <button id="full" aria-label="全屏" title="全屏"><svg class="i"><use href="#expand"/></svg></button>
 </footer>
 </main>
@@ -624,14 +1189,10 @@ function collect(){
 function inspect(i){
  if(selected===i)return;
  selected=i;
- const draft=drafting&&i===4;
- room.dataset.draft=String(draft);
- textOnce($('.sheetheading h2'),draft?'写给老同桌':'翻书的十三步');
- textOnce($('#traceTip'),draft?'序章到这里结束。点其他列，回看每一步。':'点任意一列，查看这一步。');
  $$('#trace td').forEach(cell=>cell.classList.toggle('hot',+cell.dataset.n===i));
  const s=history408[i+1];
  textOnce($('#traceCount'),i<0?'共缺页 6 次':`累计缺页 ${s.faults} 次`);
- textOnce($('#ledgerNote'),draft?'“第 5 步，你拿走了哪本？我把 1 号放回去了，下一步就得再拿回来。”':i<0?'13 次翻阅中，有 6 次需要去书架取书。这 6 次，就是缺页。':`第 ${i+1} 步，`+(s.miss?`${s.v} 号不在桌上。换出最久没翻过的 ${s.victim} 号，取回 ${s.v} 号。`:`${s.v} 号已经在桌上，直接翻阅，没有缺页。`));
+ textOnce($('#ledgerNote'),i<0?'13 次翻阅中，有 6 次需要去书架取书。这 6 次，就是缺页。':`第 ${i+1} 步，`+(s.miss?`${s.v} 号不在桌上。换出最久没翻过的 ${s.victim} 号，取回 ${s.v} 号。`:`${s.v} 号已经在桌上，直接翻阅，没有缺页。`));
 }
 $('#trace').onclick=e=>{
  let node=e.target.closest('[data-n]');if(!node)return;
@@ -642,20 +1203,558 @@ function clockText(t){return String(Math.floor(t/60)).padStart(2,'0')+':'+String
 function setAction(button,label,fn){
  button.hidden=!label;if(label){textOnce(button,label);button.onclick=fn}
 }
+// 三分钟主线。等待选择时停在决策前，所有动作都由同一时标定位。
+const subjects3=['数据结构','操作系统','计算机组成原理','计算机网络'];
+const starts3=[83,95,104,112];
+const stops3=[70,76,87,97,107,115.5];
+const cuts=[67.5,70,72,76,80,83,87,91,95,97,101,104,107,110,112,115.5,118.2,120,126,133,140,145,151,157,164,171,176,180];
+const chapters3=[['00:00','自习桌','翻书、换书，看看这两分从哪来',0],
+ ['01:10','问问同桌','圈出第 5 步，发出一条消息',70.05],
+ ['01:23','消息穿过四科','排队、调度、读取、传输',83],
+ ['02:00','两分在全卷里','把第 26 题放回 180 分钟的考场',120],
+ ['02:20','同桌的回信','拨动铅笔，比较两个人的选择',140]];
+const fifo3=[{slots:initial.slots.slice(),queue:initial.slots.slice(),faults:0}];
+for(const v of seq){
+ const prev=fifo3.at(-1), slots=prev.slots.slice(), queue=prev.queue.slice();
+ const miss=!slots.includes(v), victim=miss?queue.shift():null;
+ const pos=slots.indexOf(miss?victim:v);
+ if(miss){slots[pos]=v;queue.push(v)}
+ fifo3.push({v,slots,queue,pos,victim,miss,faults:prev.faults+Number(miss)})
+}
+const picked=new Set();
+let firstTry=null,gate3=0,marked=false,reason='',stage3='',phase3='',manualStep=0,shownPair='';
+const ease3=x=>clamp(x)**2*(3-2*clamp(x));
+function lateView(t){
+ if(gate3===70)return 'exam';
+ if(t<83)return 'letter';
+ if(t<120)return 'engine';
+ if(t<140)return 'paper';
+ return 'pair'
+}
+function subjectAt(t){return t<95?0:t<104?1:t<112?2:3}
+function controlPhase(){
+ if(elapsed<69)return '-';
+ if(showTrace)return 'record';
+ return (elapsed<70?'bookend':elapsed<76?'draft':elapsed<79?'sent':elapsed<83?'slow':elapsed<120?'device'+subjectAt(elapsed):elapsed<140?'paper':elapsed<174?'dual':'final')+String(marked)+String(!!manualStep)
+}
+function clearLocal(){
+ gate3=0;manualStep=0;reason='';marked=false;shownPair='';stage3=phase3='';
+ paperScene.reset();$('#menu3').close();
+}
+function clearStory(){clearLocal();firstTry=null;picked.clear()}
+function navigate(t,film=auto){
+ auto=film;jump(t,true)
+}
+function holdScene(){pause()}
+function switchView(v,prior){
+ const m={letter:'#note3',engine:'#engine3',paper:'#paper3',pair:'#pair3'};
+ for(const [name,sel] of Object.entries(m))$(sel).hidden=name!==v;
+ if(m[v]&&mode==='playing'&&prior!=='')effect(v==='engine'?'drop':'paper');
+ if(prior==='paper'&&v!=='paper')paperScene.reset();
+ if(v==='pair')shownPair='';
+ if(v==='engine')stage3='';
+ if(m[v])slots.forEach(el=>el.disabled=true);
+}
+function locateGate(){
+ if(elapsed>=76)marked=true;
+ if(!auto&&stops3.includes(elapsed)){gate3=elapsed;mode='wait'}
+}
+function advanceStory(t0){
+ if(!auto){
+   const stop=stops3.find(t=>t0<t&&elapsed>=t);
+   if(stop){elapsed=stop;gate3=stop;mode='wait';reason=''}
+ }
+ if((auto&&elapsed>=73.65)||elapsed>76)marked=true;
+ if(t0<76&&elapsed>=76.0&&auto)effect('paper');
+ if([89.5,100,109,116.4,141,156,162,174].some(t=>t0<t&&elapsed>=t))effect('drop')
+}
+function passGate(){
+ const from=gate3;if(!from)return;
+ if(from===76){marked=true;effect('paper')}
+
+ reason='';gate3=0;mode='paused';elapsed=from+.001;resume()
+}
+function closeTrace(){
+ showTrace=false;lastView='';lastControls='';paint()
+}
+function openTrace(){
+ if(mode==='playing')pause();
+ showTrace=true;selected=-10;lastView='';lastControls='';paint()
+}
+function textAction3(text){cue.hidden=false;textOnce(cue,text)}
+function lateControls(){
+ if(showTrace){setAction(A,'回到卷面',closeTrace);return}
+ if(mode==='end'){
+   setAction(opt,'重新体验',begin);setAction(A,manualStep?'回到结尾':'重看两份草稿',()=>manualStep?jump(180):navigate(145));return
+ }
+ if(gate3===70||elapsed<70&&mode==='playing'){
+   setAction(opt,'回看 13 步',openTrace);
+   setAction(A,'问问同桌',()=>gate3===70?passGate():navigate(70.05));return
+ }
+ if(mode==='paused'){
+   if(elapsed>=140&&manualStep)setAction(opt,'直接看结尾',()=>jump(180));
+   else if(elapsed>=120&&elapsed<140)setAction(opt,'看同桌的回信',()=>navigate(140));
+   else if(elapsed>=70&&elapsed<120)setAction(opt,auto?'切换到互动':'连续演示',()=>{auto=!auto;resume()});
+   else setAction(opt,'回到开头',reset);
+   setAction(A,'继续播放',()=>{manualStep=0;shownPair='';resume()});return
+ }
+ if(elapsed>=70&&elapsed<=76){
+   setAction(opt,'回看 13 步',openTrace);
+   setAction(A,marked?'发送给同桌　↵':'圈出第 5 步',()=>marked?send3():mark3(4));return
+ }
+ if(gate3){
+   setAction(opt,'演示这一步',passGate);
+   setAction(A,'看完整演示',()=>{auto=true;passGate()});return
+ }
+ if(elapsed<83){textAction3('本地模拟　·　不会发出真实消息');return}
+ if(elapsed<120){
+   setAction(opt,auto?'切换到互动':'连续演示',()=>{auto=!auto;paint()});
+   return
+ }
+ if(elapsed<140){setAction(opt,'停下来看卷面',pause);return}
+ if(elapsed>=174){setAction(opt,'停下来对照',pause);return}
+ textAction3('拖动铅笔，或点一个数字，让两桌一起回到那一步。')
+}
+function advanceTo3(t){
+ stopRAF();mode='paused';elapsed=t+.001;gate3=0;reason='';resume();
+}
+function mark3(i){
+ if(elapsed>76||showTrace)return;
+ if(i!==4){
+   reason='你点了第 '+(i+1)+' 步。两个人第一次换书，都发生在第 5 步。';
+   if(elapsed<72)elapsed=72;paint();return
+ }
+ marked=true;reason='';effect('paper');paint()
+}
+function send3(){
+ if(elapsed<70||elapsed>76||showTrace)return;
+ if(!marked){mark3(4);return}
+ effect('paper');advanceTo3(76)
+}
+function lateKey(e){
+ if(showTrace)return false;
+ if(e.code==='Enter'&&elapsed>=70&&elapsed<=76&&(e.target.tagName!=='BUTTON'||e.target===A||e.target.closest('#draft3')&&marked)){
+   e.preventDefault();send3();return true
+ }
+ if(e.key==='5'&&elapsed>=70&&elapsed<=76){mark3(4);return true}
+ if(gate3===87&&/^[123]$/.test(e.key)){decide3(87,+e.key);return true}
+ if(gate3===107&&/^[012]$/.test(e.key)){decide3(107,+e.key);return true}
+ if(gate3===97&&/^[9752]$/.test(e.key)){decide3(97,+e.key);return true}
+ if(elapsed>=140&&e.target!==scrub&&['ArrowLeft','ArrowRight'].includes(e.key)&&manualStep){
+   e.preventDefault();browseStep3(manualStep+(e.key==='ArrowRight'?1:-1));return true
+ }
+ return false
+}
+function renderLate(v,t){
+ if(v==='letter')renderNote(t);
+ if(v==='engine')renderEngine(t);
+ if(v==='paper')paperScene.render(t);
+ if(v==='pair')renderPair(t);
+ if(t<83)return;
+ const node=v==='engine'?engine:v==='paper'?$('#paper3'):$('#pair3');
+ const split=v==='engine'?83:v==='paper'?120:140;
+ const start=motion.matches||mode!=='playing'?1:ease3((t-split)/.78);
+ const fade=motion.matches||mode!=='playing'||v==='pair'?0:ease3((t-(v==='paper'?139.35:119.5))/.75);
+ const val=start<1||fade>0;
+ if(val||node.style.transform){
+  node.style.opacity=val?String((.12+start*.88)*(1-fade*.88)):'';
+  node.style.transform=val?`perspective(1400px) translateY(${(1-start)*4-fade*3}%) rotateX(${(1-start)*14-fade*12}deg) scale(${(v==='paper'?1.11-.11*start:.91+.09*start)-fade*.055})`:''
+ }
+}
+
+const paperScene=(()=>{
+  const root=$('#paper3'),find=s=>root.querySelector(s),all=s=>[...root.querySelectorAll(s)];
+  const ring='<svg class="p3-ring" viewBox="0 0 68 53" aria-hidden="true"><path pathLength="1" d="M49 8C35 1 9 10 6 25C0 49 45 53 59 32C71 14 48 2 29 8C21 10 16 13 13 16"/></svg>';
+  function number(n){
+    if(n===26)return '<button class="p3-q26" aria-label="第 26 题，复盘页面置换">26'+ring+'</button>';
+    if(n===43)return '<button class="p3-q43" aria-label="第 43 题，试一试数组跨页">43</button>';
+    return '<span>'+n+'</span>';
+  }
+  const range=(from,n)=>Array.from({length:n},(_,i)=>number(from+i)).join('');
+  root.innerHTML=`
+    <article class="p3-paper">
+      <div class="p3-meta"><span><b>408</b>　2025 年</span><span>180 分钟　·　闭卷　·　150 分</span></div>
+      <div class="p3-main">
+        <h2>计算机学科专业基础综合</h2>
+        <div class="p3-head"><strong>一、单项选择题</strong><span>40 题，每题 2 分，共 80 分</span></div>
+        <div class="p3-mc">${range(1,40)}</div>
+        <div class="p3-head"><strong>二、综合应用题</strong><span>7 题，共 70 分</span></div>
+        <div class="p3-long">${range(41,7)}</div>
+        <div class="p3-tail">
+          <span>第 26 题走了 <b>13 步</b>，值 <b>2 分</b>。</span>
+          <div><button data-open="26">复盘第 26 题</button><button data-open="43">试试第 43 题</button></div>
+        </div>
+      </div>
+      <div class="p3-detail" hidden>
+        <div class="p3-nav"><b></b><button class="p3-return">← 返回全卷</button></div>
+        <div class="p3-replay" hidden>
+          <h2>哪六次要去书架取书？</h2>
+          <p>桌上已有 0、1、2 号书。没有要找的书，就换掉最久没翻过的那本。</p>
+          <div class="p3-strip">${seq.map((v,i)=>`<button aria-label="第 ${i+1} 步，访问 ${v} 号页${history408[i+1].miss?'，缺页':''}" data-turn="${i}" class="${history408[i+1].miss?'p3-miss':''}">${v}</button>`).join('')}</div>
+          <small>红点表示缺页。点数字，查看这一步。</small>
+          <div class="p3-state" aria-live="polite"><span></span><span></span></div>
+          <p class="p3-reason"></p>
+          <div class="p3-answer">共缺页 <b>${history408[seq.length].faults}</b> 次，选 B。</div>
+        </div>
+        <div class="p3-array" hidden>
+          <h2>正好两页长，怎么占了三页？</h2>
+          <p>数组里有 2048 个整数，每个占 4 字节。把它铺成一条 8192 字节的纸带，每页能放 4096 字节。</p>
+          <div class="p3-align">
+            <button data-offset="0">从页首开始</button><button data-offset="32">向右移 32 字节</button>
+          </div>
+          <div class="p3-pages">
+            <div><span>第 1 页</span><b></b></div><div><span>第 2 页</span><b>4096 B</b></div><div><span>第 3 页</span><b></b></div>
+            <i></i><em></em>${ring}
+          </div>
+          <p class="p3-explain" aria-live="polite"></p>
+        </div>
+      </div>
+    </article>`;
+  const main=find('.p3-main'),detail=find('.p3-detail'),back=find('.p3-return'),
+    replay=find('.p3-replay'),array=find('.p3-array'),q26=find('.p3-q26'),q43=find('.p3-q43'),
+    heads=all('.p3-head'),long=all('.p3-long>*'),circle=find('.p3-q26 path'),
+    tail=find('.p3-tail'),strip=all('[data-turn]'),widths=all('.p3-pages b');
+  let at=null,opener=null,time=120;
+  function step(i){
+    const s=history408[i+1];
+    strip.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+    const [counts,books]=all('.p3-state span');
+    counts.textContent='第 '+(i+1)+' 步 · 已缺页 '+s.faults+' 次';
+    books.innerHTML='桌上　'+s.slots.map((v,j)=>j===s.pos?'<b>'+v+'</b>':v).join('　');
+    find('.p3-reason').textContent=s.miss?
+      `${s.v} 号书不在桌上。换走最久没翻过的 ${s.victim} 号书，取来 ${s.v} 号书。`:
+      `${s.v} 号书就在桌上，直接翻开，不增加缺页次数。`;
+  }
+  function offset(x){
+    const shifted=x===32;
+    array.classList.toggle('p3-shift',shifted);
+    all('[data-offset]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.offset)===x));
+    widths[0].textContent=(4096-x)+' B';
+    widths[2].textContent=x+' B';
+    find('.p3-explain').innerHTML=shifted?
+      '第 1 页只剩 4064 字节。最后 <b>32 字节</b> 落在第 3 页，所以共占 <b>3 页</b>。':
+      '纸带从页首开始，刚好铺满 <b>2 页</b>。试着把起点向右移 32 字节。';
+  }
+  function open(n,b){
+    holdScene();
+    at=time;
+    opener=b;
+    main.hidden=true;
+    detail.hidden=false;
+    replay.hidden=n!==26;
+    array.hidden=n!==43;
+    find('.p3-nav b').textContent=n===26?'第 26 题 · 操作系统':'第 43 题 · 计算机组成原理（节选）';
+    if(n===26)step(4);else offset(0);
+    effect('paper');
+    back.focus({preventScroll:true});
+  }
+  function reset(){
+    detail.hidden=true;
+    main.hidden=false;
+    at=null;
+    opener=null;
+  }
+  function close(){
+    const target=opener;
+    reset();
+    effect('paper');
+    target?.focus({preventScroll:true});
+  }
+  q26.onclick=()=>open(26,q26);
+  q43.onclick=()=>open(43,q43);
+  all('[data-open]').forEach(b=>b.onclick=()=>open(+b.dataset.open,b));
+  back.onclick=close;
+  strip.forEach((b,i)=>b.onclick=()=>step(i));
+  all('[data-offset]').forEach(b=>b.onclick=()=>{offset(+b.dataset.offset);effect('paper')});
+  root.addEventListener('keydown',e=>{if(e.key==='Escape'&&at!==null){e.preventDefault();close()}});
+  const spread=all('.p3-mc>*').map((b,i)=>[b,Math.hypot(i%10-5,Math.floor(i/10)-2)])
+    .filter(([b])=>b!==q26).sort((a,b)=>a[1]-b[1]);
+  const schedule=[[heads[0],1.65],...spread.map(([b],i)=>[b,2.05+i*.145]),
+    [heads[1],8],...long.map((b,i)=>[b,8.6+i*.54]),[tail,13.1]];
+  function render(t){
+    if(at!==null&&Math.abs(t-at)>.001)reset();
+    time=t;
+    const u=motion.matches?20:t-120;
+    const shrink=clamp((u-.65)/1.55);
+    if(shrink<1||q26.style.transform!=='none')q26.style.transform=shrink===1?'none':`scale(${1+1.25*(1-shrink)**2})`;
+    if(u<1.03||circle.style.strokeDashoffset!=='0')circle.style.strokeDashoffset=1-clamp((u+.12)/1.15);
+    for(const [b,start] of schedule){
+      const k=clamp((u-start)/.56);
+      const v=k===0?'hidden':'visible';
+      if(b.style.visibility!==v)b.style.visibility=v;
+      const alpha=String(Math.round(k*1000)/1000);
+      if(b.style.opacity!==alpha)b.style.opacity=alpha;
+    }
+  }
+  return {render,reset};
+})();
+
+// 纸面上只保留一次批注，信封的运动和播放器共用进度。
+const ring3='<svg viewBox="0 0 52 46" class="loop3" aria-hidden="true"><path pathLength="1" d="M40 8C24-2-5 12 7 34S56 36 46 14Q37 0 19 8L12 12"/></svg>';
+$('#draft3').innerHTML=seq.map((n,i)=>`<button aria-label="第 ${i+1} 步，翻 ${n} 号书" data-i="${i}">${n}${i===4?ring3:''}</button>`).join('');
+$('#draft3').onclick=e=>{const k=e.target.closest('button');if(k)mark3(+k.dataset.i)};
+function renderNote(t){
+ const host=$('#note3'),paper=$('.mail3'),env=$('.mailer3'),sent=t>76;
+ host.classList.toggle('isMarked',marked);
+ host.classList.toggle('isSent',sent);
+ const k=motion.matches?1:ease3((t-70)/.78),q=motion.matches?Number(t>79):ease3((t-77.2)/1.8);
+ const fly=motion.matches?0:ease3((t-81.8)/1.2);
+ paper.style.transform=`perspective(1100px) translateY(${(1-k)*7+q*6}%) rotateX(${-q*64}deg) rotate(${(1-k)*6-.85}deg) scale(${.95+.05*k-.63*q})`;
+ paper.style.opacity=(.38+.62*k)*(1-q*q);
+ paper.style.visibility=q===1?'hidden':'visible';paper.inert=sent;
+ env.style.opacity=q*(1-fly*.96);env.style.transform=`translate(${fly*18}vw,${-fly*22}vh) rotate(${fly*-17}deg) scale(${.55+.45*q-.54*fly})`;
+ textOnce($('#marked3'),sent?'已附上第 5 步':marked?'第 5 步已圈出':'圈出第 5 步');
+ textOnce($('#mailNote3'),sent?'正在发送　·　把草稿交给电脑':reason||(marked?'那时我把 1 号放回去了。下一步，偏偏又要读它。':'点取书单的第 5 个数字，再把问题发给同桌。'));
+}
+// 机器的四个视图，铜线与插座留在同一块电路板上。
+const pcb=$('#traces3'),engine=$('#engine3');
+function makeTraces3(){
+ let paths='';
+ for(const [x,y] of [[0,0],[1000,0],[0,360],[1000,360]]){
+   const mirror=`translate(${x} ${y}) scale(${x?-1:1} ${y?-1:1})`;
+   let g='';
+   for(let i=0;i<13;i++){
+     const px=56+i*9,py=47+i*9,dx=212-i*11;
+     const d=i<8?`M-5 ${py} H${dx} l37 -37 H${dx+82} l18 -18 V-4`:`M${px+270} -4 V${18+(i-8)*8} l22 22 H${px+316}`;
+     g+=`<path d="${d}"/><circle cx="${i<8?dx+56:px+316}" cy="${i<8?py-37:40+(i-8)*8}" r="3"/>`;
+   }
+   for(let i=0;i<9;i++)g+=`<path d="M${i*9+14} 173 v-9 l12 -12 v-${15+i*3}"/><circle cx="${i*9+26}" cy="${137-i*3}" r="2.1"/>`;
+   paths+=`<g transform="${mirror}">${g}</g>`;
+ }
+ pcb.innerHTML=paths;
+}
+makeTraces3();
+$('#subjects3').innerHTML=subjects3.map((s,i)=>`<button data-sub="${i}"><i>0${i+1}</i><span>${s}</span></button>`).join('');
+$('#subjects3').onclick=e=>{
+ const btn=e.target.closest('button');if(btn)navigate(starts3[+btn.dataset.sub])
+};
+const board3=$('#board3');
+const action3=(k,val,name,cls='')=>`<button class="${cls}" data-test="${k}" data-ans="${val}">${name}</button>`;
+const names3={9:'渲染',7:'发消息',5:'索引',2:'备份'};
+function chip3(n){return action3(97,n,`<b>${n}</b><span>${names3[n]}</span>`,'ic3 chip'+n)}
+const cpu3=`<div id="line3">
+ <div class="queue3">
+  <svg class="wires3" viewBox="0 0 800 120" preserveAspectRatio="none" aria-hidden="true">
+    <defs><marker id="hotarr3" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="14" viewBox="0 0 13 14" refX="11" refY="7" orient="auto"><path d="M1 1L11 7L1 13" stroke="#ffcf79" fill="none" stroke-width="3"/></marker></defs>
+    <path class="original3" d="M160 62H430" marker-end="url(#hotarr3)"/>
+    <path class="perm3" d="M565 62H628" marker-end="url(#hotarr3)"/>
+    <path class="conn3 join53" pathLength="1" d="M364 62H430" marker-end="url(#hotarr3)"/>
+    <path class="conn3 join93" pathLength="1" d="M166 62H230" marker-end="url(#hotarr3)"/>
+  </svg>
+  ${[9,7,5,2].map(chip3).join('')}
+ </div>
+ <div class="rack3">
+  <div class="gap3">${[['9 之前',1],['9 和 5 之间',2],['5 和 2 之间',3]].map(([s,v])=>action3(87,v,s)).join('')}</div>
+  <div class="joint3"><span>7 → 5</span><i></i><span>9 → 7</span></div>
+  <div class="ticker3"><span class="clocklabel3">单核 CPU</span>${['原任务','原任务','渲染','渲染','渲染','发送'].map((s,i)=>`<b data-beat="${i}">${s}</b>`).join('')}</div>
+ </div>
+</div>`;
+const memory3=`<div class="reader3">
+ <div class="draw3"><span>第 5 步</span><b>5${ring3}</b><small>圈出的一笔</small></div>
+ <div class="bus3"><i></i></div>
+ <div class="mapper3"><span>页 表</span><b>5 → 2</b><small>页号 → 页框号</small></div>
+ <div class="bus3"><i></i></div>
+ <div class="ram3"><span>物理内存</span><div>${[0,1,2].map(n=>action3(107,n,'页框 '+n,'frameKey3')).join('')}</div></div>
+ </div><div class="addr3"><span class="aFrame3">2</span> <em>×</em> 4096 <em>+</em> 32 <em>=</em> <strong>8224</strong></div>`;
+function icon3(n){
+ return `<svg viewBox="0 0 80 68" aria-hidden="true">${[
+ '<rect x="8" y="6" width="64" height="42" rx="4"/><path d="M34 49l-3 11h18l-3-11M22 60h36M18 17h14v11h16M44 27l5-5 5 5"/><path d="M13 40h54"/>',
+ '<rect x="14" y="4" width="52" height="17" rx="3"/><rect x="14" y="25" width="52" height="17" rx="3"/><rect x="14" y="46" width="52" height="17" rx="3"/><path d="M23 12h2m7 0h2M23 33h2m7 0h2M23 54h2m7 0h2m9 0h14m-14-21h14M43 12h14"/>',
+ '<path d="M66 31c0 14-12 25-27 25-3 0-6-.5-9-1L14 61l4-15A24 24 0 0 1 11 30C11 16 23 5 39 5S66 17 66 31Z"/><circle cx="38" cy="23" r="8"/><path d="M22 44c2-13 29-14 32 0"/>'
+ ][n]}</svg>`
+}
+const wire3=`<div class="net3">
+ ${['我的电脑','中转服务','老同桌'].map((s,i)=>`<div class="peer3">${icon3(i)}<b>${s}</b></div>${i<2?'<div class="lane3"><i></i><em></em><small></small></div>':''}`).join('')}
+ </div><div class="netask3">${action3(115.5,900,'重发全部 900 B')}${action3(115.5,300,'只重发末段 300 B')}</div><div class="receipt3"></div>`;
+board3.onclick=e=>{
+ const button=e.target.closest('[data-test]');if(button)decide3(+button.dataset.test,+button.dataset.ans)
+};
+function decide3(stop,n){
+ if(auto||showTrace||elapsed<({87:83,97:95,107:104,115.5:114.45})[stop]||elapsed>stop)return;
+ const correct=({87:2,97:9,107:2,115.5:300})[stop];
+ if(n!==correct){
+  stopRAF();elapsed=stop;gate3=stop;mode='wait';
+  reason=stop===87?(n===1?'9 比 7 大，应该排在 7 的前面。':'7 比 5 大，要让 7 排在 5 的前面。'):stop===97?'队首的优先级是 9。处理器空出时，先看队首。':stop===107?'5 是页号。沿着中间的箭头读，右边的数字才是页框号。':'前 600 字节已经确认过，不用再送一遍。';
+  paint();return
+ }
+
+ effect('drop');advanceTo3(stop)
+}
+function describe3(heading,line,caption){
+ textOnce($('#h3'),heading);textOnce($('#sub3'),line);textOnce($('#screen3'),reason||caption);
+ $('#screen3').classList.toggle('error3',!!reason);
+}
+function enable3(b,v){if(b.disabled===v)b.disabled=!v}
+function renderEngine(t){
+ const i=subjectAt(t);
+ const stage=i<2?'queue':i===2?'address':'wire';
+ if(stage3!==stage){
+   board3.innerHTML=[cpu3,cpu3,memory3,wire3][i];
+   stage3=stage;engine.dataset.station=stage;
+ }
+ if(phase3!==String(i)){
+  engine.dataset.part=i;
+  $$('#subjects3 button').forEach((el,k)=>{el.className=k<i?'done3':k===i?'current3':'';el.setAttribute('aria-current',k===i?'step':'false')});
+  phase3=String(i)
+ }
+ const set=(name,num)=>board3.style.setProperty('--'+name,clamp(num).toFixed(4));
+ if(i<2){
+  const placing=t>87,first=t>=89,second=t>=91.3,run=i===1;
+  board3.dataset.task=run?'run':placing?'place':'ask';
+  set('drop',motion.matches?Number(placing):ease3((t-87)/1.65));
+  set('one',motion.matches?Number(first):ease3((t-89)/1.34));
+  set('two',motion.matches?Number(second):ease3((t-91.3)/1.4));
+  $$('.gap3 button').forEach(b=>enable3(b,!auto&&!placing));
+  $$('.ic3').forEach(b=>{
+    enable3(b,!auto&&run&&t<=97);
+    b.classList.toggle('working',run&&t>97&&+b.dataset.ans===(t<100?9:7));
+  });
+  if(!run){
+   describe3(!placing?'把发送任务插在哪里？':'先把 7 连到 5，再让 9 指向 7',
+    !placing?'数字越大，越靠前。要发的这条消息，优先级是 7。':'单链表中，每个任务只记得下一位是谁。',
+    !placing?(auto?'沿着队首往后找。9 比 7 大，5 比 7 小。':'点选一个位置，让队伍依旧从大到小排列。'):second?'9 → 7 → 5 → 2　　比较两次，消息排在第二。':first?'先让 7 指向 5，记住后面那一段。':'9 原来指向 5。这条旧线先留着。')
+  }else{
+   board3.classList.toggle('guess3',t<=97);
+   const beats=t<=97?Math.min(2,Math.floor(t-95)+1):Math.min(6,Math.floor(t-95)+1);
+   $$('.ticker3 b').forEach((node,k)=>{node.className=k<beats?'lit3':''});
+   describe3(t<=97?'处理器空出来，先运行谁？':t<100?'先让队首的 9 运行':'等了 5 拍，才轮到发送',
+    t<=97?'只有一个处理器。当前任务还要运行 2 拍，不能被打断。':t<100?'9 号运行 3 拍，然后停下来等设备。':'原任务用了 2 拍，9 号又用了 3 拍。现在 7 号开始运行。',
+    t<=97?(auto?'从就绪队列中选优先级最高的任务。':'点一个任务，选出下一个使用处理器的任务。'):t<100?'9 号正在运行，7 号还在排队。':'排进队列和真正运行，中间隔了 2 + 3 = 5 拍。')
+  }
+ }else if(i===2){
+   const ask=t<=107&&!auto;
+   $$('.frameKey3').forEach(b=>enable3(b,ask));
+   textOnce($('.aFrame3'),ask?'?':'2');
+   set('address',motion.matches?1:ease3((t-104.8)/2.1));set('ram',motion.matches?Number(!ask):ease3((t-107.05)/1.9));
+   textOnce($('.addr3 strong'),ask?'?':'8224');
+   set('sum',ask||motion.matches?1:ease3((t-108.45)/.8));
+   describe3(ask?'这次该读哪个页框？':t<108?'刚才的红圈，存在哪里？':'找到那一笔的第一个字节',
+    t<108?'在这台教学机上，红圈的第一个字节在第 5 号页，页内偏移 32 字节。':'页表告诉我们，5 号页在 2 号页框里。每页有 4096 字节。',
+    ask?'读中间的页表，再点右边对应的页框。':t<108?'查页表，把页号换成页框号。':'从 2 号页框的起点再走 32 字节，物理地址就是 8224。')
+ }else{
+   const ask=t>=114.45&&t<=115.5;
+   board3.dataset.task=ask?'resend':'travel';
+   $$('.netask3 button').forEach(b=>enable3(b,ask&&!auto));
+   const first=t<114.45,received=t>116.8;
+   const lanes=$$('.lane3'),peers=$$('.peer3');
+   const moveNet=(k,n,tag,ack=false,loss=false)=>{
+    const box=lanes[k],v=motion.matches?.5:clamp(n);
+    box.style.setProperty('--net',v);box.classList.toggle('lost3',loss);box.classList.toggle('ack3',ack);
+    textOnce(box.querySelector('small'),tag);box.classList.toggle('muted3',!tag)
+   };
+   moveNet(0,t<113? t-112:t<113.65?1-(t-113)/.65:t<114.45?(t-113.65)*.74:ask?.6:received?1-(t-116.8)/1.15:(t-115.5)/1.3,
+     t<113?'600 B':t<113.65?'确认':t<=115.5?'300 B':t<116.8?'重传':t<118.1?'确认':'', t>=113&&t<113.65||received,t>=114.45&&t<=115.5);
+   moveNet(1,(t-117.8)/1.36,t>=117.8?'转交':'');
+   peers[1].classList.toggle('delivered3',received);peers[2].classList.toggle('delivered3',t>=119);
+   textOnce($('.receipt3'),t<113.65?'第一段　600 字节':t<114.45?'末段　300 字节':t<116.8?'只重传末段　300 字节':t<119?'服务端已收齐 900 字节':'同桌的设备已收到');
+   describe3(first?'一张草稿，分成两段送出':ask?'最后一段丢了，重发多少？':received?'服务端收齐了，同桌看了吗？':'只补上丢失的 300 字节',
+   first?'在已有的 TCP 连接上，先发 600 字节，再发 300 字节。':ask?'前 600 字节已确认。末段丢失，等到重传超时。':received?'TCP 确认只能说明字节到了服务端。还要由它把消息转给同桌。':'等待超时后，电脑把没被确认的末段再发一次。',
+   t>=119?'老同桌回信了。先看看那两分在整张试卷的哪里。':received?'要知道同桌读过没有，还需要他的回音。':ask?'没有新数据要发。你会怎样补齐这张草稿？':'图中只画出这条消息经过的几站。')
+ }
+}
+// 回信：两张桌子共用取书单和物理位置，各自更新换出顺序。
+const desks3=[$('#lru3'),$('#fifo3')];
+desks3.forEach((d,i)=>{
+ d.innerHTML=`<div class="placard3"><h3>${i?'老同桌':'你的桌子'}</h3><span>${i?'先进先出 · FIFO':'最近最少使用 · LRU'}</span></div>
+ <div class="minis3">${[0,1,2].map((n,k)=>`<div class="mini3" style="--twist:${[-3,1,3][k]}deg"></div>`).join('')}</div>
+ <div class="deskinfo3"><span></span><b></b></div>`
+});
+$('#marks3').innerHTML=seq.map(n=>`<span>${n}</span>`).join('');
+function browseStep3(n){
+ if(elapsed<140)return;
+ manualStep=clamp(n,1,13);
+ if(mode==='playing'){stopRAF();mode='paused'}
+ paint()
+}
+$('#browse3').oninput=e=>browseStep3(+e.target.value);
+function compareMoment(t){
+ if(manualStep)return manualStep;
+ if(t<145.5)return 13;
+ if(t<149)return Math.max(4,13-Math.floor((t-145.5)/.36));
+ if(t<156)return 4;
+ if(t<162)return 5;
+ if(t<167)return 6;
+ if(t<174)return Math.min(13,7+Math.floor((t-167)/.83));
+ return firstTry?.step||5
+}
+function describeBook3(s,n,i){
+ if(n===4)return i?'0 号还是最早放上桌的':'0 号成了刚翻过的那本';
+ if(n===13)return '桌上都有 0、2、3 号';
+ return s.miss?`换走 ${s.victim} 号，取来 ${s.v} 号`:`直接翻 ${s.v} 号，不用换`
+}
+function connectDesks3(){
+ const svg=$('#links3');
+ if(svg.hidden||getComputedStyle(svg).display==='none')return;
+ const b=svg.getBoundingClientRect();if(!b.width)return;
+ svg.setAttribute('viewBox',`0 0 ${b.width} ${b.height}`);
+ svg.innerHTML=[0,2,3].map((n,i)=>{
+  const [l,r]=desks3.map(d=>d.querySelector(`[data-volume="${n}"]`)?.getBoundingClientRect());
+  if(!r||!l)return '';
+  const x=l.left-b.left+l.width/2,y=l.bottom-b.top+6,x1=r.left-b.left+r.width/2,y1=r.bottom-b.top+6;
+  const h= y+b.height*(.08+i*.04);
+  return `<path d="M${x} ${y} C${x} ${h} ${x1} ${h} ${x1} ${y1}"/><circle cx="${x}" cy="${y}" r="2"/><circle cx="${x1}" cy="${y1}" r="2"/>`
+ }).join('')
+}
+function renderPair(t){
+ const n=compareMoment(t),arr=[history408[n],fifo3[n]],last=t>=174&&!manualStep;
+ const back=t>=145.5&&t<149&&!manualStep,key=[n,last,back,t<144,manualStep].join('/');
+ if(shownPair===key)return;
+ const before=shownPair;shownPair=key;
+ let over='同桌的回信　/　第 '+n+' 步',head='',sub='';
+ if(last){
+   over=firstTry?'你第一次改选的地方　/　第 '+n+' 步':picked.size?'回到第一次换书　/　第 5 步':'示范回放　/　第 5 步';
+   head='他少跑了一趟，却丢了这两分。';
+   sub=firstTry?`你起初想换走 ${firstTry.book} 号。题目要求用 LRU，这步应换走 ${arr[0].victim} 号。`:'题目指定 LRU。按上次翻阅时间换书，缺页 6 次，选 B。';
+ }else if(back){
+   over='两份草稿　/　倒回第 4 步';head='从哪一步开始不同？';sub='两边都按 0、1、2 的顺序把书放上桌。'
+ }else if(n===13){
+   over='老同桌的回信';
+   head=t<144?'“我换走了 0。你呢？”':'一样的三本书，差了一趟。';
+   sub='你去书架 6 次，他去了 5 次。最后，桌上都留下了 0、2、3。'
+ }else if(n===4){
+   head='第 4 步，又翻了一次 0。';sub='你记的是上次翻开的时间。同桌记的是哪本先放上桌。'
+ }else if(n===5){
+   head='要取 5 号，你们换走了不同的书。';sub='1 号最久没翻，你把它放回去了。0 号最早上桌，同桌拿走了它。'
+ }else if(n===6){
+   head='下一本，偏偏就是 1 号。';sub='你得再去一趟书架。同桌伸手就能翻到它。'
+ }else{
+   head=`第 ${n} 步，一起翻开 ${seq[n-1]} 号。`;
+   sub=n<4?'起初两张桌子上都有这本书。放上桌的顺序是 0、1、2。':'两边继续按各自的规则换书。多出来的那一趟，一直留到了最后。'
+ }
+ textOnce($('#pairOver3'),over);textOnce($('#pairTitle3'),head);textOnce($('#pairHint3'),sub);
+ if(last){
+   const s=$('#pairHint3'),[a,b]=sub.split('LRU');s.innerHTML=a+'<strong>LRU'+ring3+'</strong>'+b
+ }
+ $('#pair3').classList.toggle('last3',last);
+ arr.forEach((s,i)=>{
+  const desk=desks3[i];textOnce(desk.querySelector('.deskinfo3 span'),describeBook3(s,n,i));
+  textOnce(desk.querySelector('.deskinfo3 b'),last?`全程 ${(i?fifo3:history408).at(-1).faults} 次`:`取书 ${s.faults} 次`);
+  desk.querySelectorAll('.mini3').forEach((node,k)=>{
+   const changed=node.dataset.volume!==String(s.slots[k]);
+   changeBook(node,s.slots[k]);node.classList.toggle('focus3',s.pos===k&&n!==13);
+   node.setAttribute('aria-label',s.slots[k]+' 号书');
+   if(changed&&before&&!motion.matches&&!manualStep)node.querySelector('.object').animate([{opacity:.12,translate:'0 -13%'},{opacity:1,translate:'0 0'}],{duration:back?185:440,easing:'ease-out'})
+  })
+ });
+ const svg=$('#links3');svg.toggleAttribute('hidden',n!==13);
+ if(n===13)connectDesks3();
+ $('#browse3').value=n;$('#browse3').setAttribute('aria-valuetext',`第 ${n} 步，翻 ${seq[n-1]} 号`);
+ textOnce($('#step3'),'第 '+n+' 步');
+ $('#pencil3').style.setProperty('--pos',((n-.5)/13*100)+'%');
+ $$('#marks3 span').forEach((el,i)=>el.className=i===n-1?'on3':i<n?'past3':'')
+}
+window.addEventListener('resize',()=>{if(lastView==='pair')connectDesks3()});
+
 function controlUI(){
  B.hidden=mode!=='idle';$('#playbar').hidden=mode==='idle';
  const active=mode==='playing';
  toggle.querySelector('use').setAttribute('href',active?'#pause':mode==='end'?'#redo':'#play');
  let action=active?'暂停':mode==='end'?'重播':waiting()?'演示这一步':'继续播放';
+ if(showTrace)action='回到卷面';else if(gate3)action=gate3===70?'问问同桌':gate3===76?'发送':'演示这一步';
  toggle.title=action;toggle.setAttribute('aria-label',action);
  A.hidden=opt.hidden=cue.hidden=true;
- if(mode==='idle')return;
- if(mode==='end'){
-   const trace=(open,draft=false)=>{
-     showTrace=open;drafting=draft;selected=-10;lastView='';paint();if(draft)inspect(4);
-   };
-   setAction(opt,showTrace?'重播序章':'回看 13 步',showTrace?begin:()=>trace(true));
-   setAction(A,showTrace?'回到卷面':'问问同桌',showTrace?()=>trace(false):()=>trace(true,true))
+ if(mode==='idle'){setAction(opt,'从「问同桌」接着看 →',()=>navigate(70.05));return}
+ if(elapsed>=69){lateControls();return
  }else if(waiting()){
    setAction(opt,'演示这一步',answer);setAction(A,'看完整演示',()=>{auto=true;answer()})
  }else if(mode==='paused'){
@@ -675,19 +1774,19 @@ function controlUI(){
  }
 }
 function paint(){
- const v=showTrace||elapsed>=55&&elapsed<62?'ledger':elapsed>=62?'exam':elapsed>=50?'memory':'books';
+ const v=showTrace?'ledger':elapsed>=70?lateView(elapsed):elapsed>=55&&elapsed<62?'ledger':elapsed>=62?'exam':elapsed>=50?'memory':'books';
  const viewChanged=v!==lastView;
  if(viewChanged){
-   room.dataset.view=v;lastView=v;
+   switchView(v,lastView);room.dataset.view=v;lastView=v;
    $('#ledger').hidden=v!=='ledger';$('#exam').hidden=v!=='exam';
    if(v==='ledger'){selected=-9;inspect(-1)}
    if((v==='exam'||v==='ledger')&&mode==='playing')effect('paper')
  }
- const key=[mode,gate,done,auto,all,showTrace,drafting,elapsed>=12,elapsed>=48.3,elapsed>=50,elapsed>=55,elapsed>=62].join(',');
- if(lastControls!==key){lastControls=key;room.dataset.wait=String(waiting());room.dataset.running=String(mode==='playing');controlUI()}
+ const key=[viewChanged?v:lastView,mode,gate,done,auto,all,showTrace,gate3,controlPhase(),elapsed>=12,elapsed>=48.3,elapsed>=50,elapsed>=55,elapsed>=62].join(',');
+ if(lastControls!==key){lastControls=key;room.dataset.wait=String(waiting());room.dataset.mode=mode;room.dataset.running=String(mode==='playing');controlUI()}
  let segment=elapsed>=50?5:elapsed>=32.5?4:elapsed>=23.2?3:elapsed>=17.5?2:1;
  let sceneKey=[done,gate,mode,segment,feedback].join('|');
- if(sceneKey!==lastScene||viewChanged){
+ if(elapsed<70&&(sceneKey!==lastScene||viewChanged)){
   scene();lastScene=sceneKey
  }
  if(v==='books'||v==='memory'){
@@ -718,27 +1817,33 @@ function paint(){
    $('#score').style.opacity=stamp;
    $('#score').style.transform=`rotate(-6deg) scale(${motion.matches?1:1+(1-stamp)*.8})`;
  }
+ if(elapsed>=70&&!showTrace)renderLate(v,elapsed);
  collect();updateAnimations();
- scrub.value=elapsed;$('#track').style.setProperty('--pct',elapsed/70*100+'%');
- textOnce($('#duration'),clockText(elapsed)+' / 01:10');
+ scrub.value=elapsed;$('#track').style.setProperty('--pct',elapsed/180*100+'%');
+ textOnce($('#duration'),clockText(elapsed)+' / 03:00');
 }
 function stopRAF(){cancelAnimationFrame(raf);raf=0}
 function tick(now){
  if(mode!=='playing')return;
  const dt=Math.max(0,Math.min((now-prevTime)/1000,.25));prevTime=now;
  const before=elapsed;
- elapsed=Math.min(70,elapsed+dt);
+ elapsed=Math.min(180,elapsed+dt);
  if(done<seq.length&&elapsed>=cues[done]){
   if(!auto&&history408[done+1].miss&&(done<6||all)){
     gate=done;elapsed=cues[done];mode='wait';feedback='';wrong=-1;cleanAnimations();
   }else flip(done)
  }
  if(before<66.5&&elapsed>=66.5)effect('drop');
- if(elapsed>=70){mode='end';elapsed=70}
+ if(elapsed>=69)advanceStory(before);
+ if(elapsed>=180){mode='end';elapsed=180}
  paint();
  if(mode==='playing')raf=requestAnimationFrame(tick)
 }
 function resume(){
+ if(manualStep){manualStep=0;shownPair=''}
+ if(showTrace){return closeTrace()}
+ if(gate3){return passGate()}
+ if(elapsed>=120&&elapsed<140)paperScene.reset();
  if(waiting()){answer();return}
  if(mode==='end'||mode==='idle'){begin();return}
  stopRAF();mode='playing';prevTime=performance.now();paint();raf=requestAnimationFrame(tick)
@@ -748,7 +1853,7 @@ function pause(){
  stopRAF();mode='paused';paint()
 }
 function reset(){
- stopRAF();mode='idle';elapsed=0;auto=all=showTrace=drafting=false;gate=-1;staticState(0);lastView='';lastControls='';paint()
+ clearStory();stopRAF();mode='idle';elapsed=0;auto=all=showTrace=drafting=false;gate=-1;staticState(0);lastView='';lastControls='';paint()
 }
 function begin(){
  reset();mode='paused';resume()
@@ -758,6 +1863,7 @@ function answer(){
  let i=gate;gate=-1;elapsed=cues[i];flip(i);mode='paused';resume()
 }
 function choose(pos){
+ if(elapsed>=69)return;
  if(mode==='idle'){
     if(pos===0)begin();
     else{feedback='取书单从 0 号开始。点 0 号书，或者按下“开始翻书”。';paint()}
@@ -765,19 +1871,20 @@ function choose(pos){
  }
  if(!waiting())return;
  let n=history408[done].slots[pos],wanted=history408[done+1].victim;
- if(n===wanted){answer();return}
+ if(n===wanted){picked.add(done+1);answer();return}
+ if(!firstTry)firstTry={step:done+1,book:n};
  if(gate===4)feedback=n===0?'0 号刚刚又翻过。看看还有哪本更久没动过。':'第 3 步翻过 2 号。哪本从第 2 步起就没再翻过？';
  else feedback=`${n} 号上次是第 ${history408[done].last[n]} 步翻的。哪本比它更早？`;
  wrong=pos;tries++;lastScene='';paint();recallBook(pos);
 }
 function jump(t,run=false,forceAsk=false){
- stopRAF();elapsed=clamp(t,0,70);showTrace=drafting=false;gate=-1;selected=-10;
+ stopRAF();clearLocal();elapsed=clamp(t,0,180);showTrace=false;gate=-1;selected=-10;
  const count=cues.filter(x=>x<=elapsed+.00001).length;
  const at=count-1;
  if(at>=0&&Math.abs(cues[at]-elapsed)<.001&&history408[at+1].miss&&(forceAsk||(!auto&&(at<6||all)))){
    staticState(at);gate=at;mode='wait';elapsed=cues[at]
  }else{
-   staticState(count);mode=elapsed>=70?'end':'paused'
+   staticState(count);mode=elapsed>=180?'end':'paused';locateGate()
  }
  lastView='';lastControls='';paint();
  if(run&&mode==='paused')resume()
@@ -785,6 +1892,7 @@ function jump(t,run=false,forceAsk=false){
 function goBack(){
  if(mode==='idle')return;
  if(showTrace||(lastView==='ledger'&&mode==='paused'&&selected>=0)){inspect(selected<0?12:Math.max(0,selected-1));return}
+ if(elapsed>=69){jump([...cuts].reverse().find(t=>t<elapsed-(stops3.includes(t)?.0005:.12))??67.5);return}
  if(elapsed>=55){jump(elapsed>=62?57:52);return}
  if(elapsed>=50){jump(cues[12]);return}
  const idx=waiting()?gate-1:done-1;
@@ -797,7 +1905,8 @@ function forward(){
  if(mode==='idle'){begin();return}
  if(showTrace||(lastView==='ledger'&&mode==='paused'&&selected>=0)){inspect(Math.min(12,selected+1));return}
  if(waiting()){answer();return}
- const future=[...cues,52,56,63.3,67.1,70].find(t=>t>elapsed+.01);
+ if(gate3){passGate();return}
+ const future=[...cues,52,56,63.3,...cuts].find(t=>t>elapsed+.01);
  if(future!=null)jump(future,mode==='playing')
 }
 function togglePlay(){if(mode==='playing')pause();else resume()}
@@ -809,7 +1918,9 @@ scrub.addEventListener('input',()=>jump(Number(scrub.value)));
 scrub.addEventListener('change',()=>{if(wasPlaying&&mode==='paused')resume();wasPlaying=false});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
 document.onkeydown=e=>{
- if(e.ctrlKey||e.altKey||e.metaKey||e.repeat)return;
+ if(e.ctrlKey||e.altKey||e.metaKey||e.repeat||$('#menu3').open)return;
+ if(e.target.tagName==='INPUT')return;
+ if(elapsed>=69&&lateKey(e))return;
  if(e.key>='0'&&e.key<='5'&&e.key.length===1){const i=history408[done].slots.indexOf(+e.key);if(i!==-1)choose(i);return}
  if(e.target===scrub)return;
  if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();togglePlay()}
@@ -825,7 +1936,35 @@ document.addEventListener('fullscreenchange',()=>{
  const on=!!document.fullscreenElement;
  $('#full use').setAttribute('href',on?'#collapse':'#expand');$('#full').title=on?'退出全屏':'全屏';$('#full').setAttribute('aria-label',$('#full').title)
 });
+const chapterMenu=$('#menu3');
+let restartMenu=false;
+$('#chapterList3').innerHTML=chapters3.map(([time,head,sub,t])=>`<button data-at="${t}"><time>${time}</time><div><b>${head}</b><small>${sub}</small></div><i>→</i></button>`).join('');
+$('#chap').onclick=()=>{
+ restartMenu=mode==='playing';pause();chapterMenu.showModal();
+ $$('#chapterList3 button').forEach((b,i)=>b.classList.toggle('now3',elapsed>=Math.floor(+b.dataset.at)&&elapsed<(Math.floor(chapters3[i+1]?.[3])||181)))
+};
+function dismissMenu(){chapterMenu.close();if(restartMenu)resume();restartMenu=false}
+$('#close3').onclick=dismissMenu;
+chapterMenu.oncancel=e=>{e.preventDefault();dismissMenu()};
+chapterMenu.onclick=e=>{if(e.target===chapterMenu){
+ const b=chapterMenu.getBoundingClientRect();
+ if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dismissMenu()
+}};
+$('#chapterList3').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ chapterMenu.close();restartMenu=false;
+ const t=+b.dataset.at;
+ if(t===0)begin();else navigate(t,false)
+};
+$('#film3').onclick=()=>{chapterMenu.close();reset();auto=true;mode='paused';resume()};
+function goHash(){
+ const n=({ask:70.05,queue:83,cpu:95,read:104,net:112,paper:120,reply:140})[location.hash.slice(1)];
+ if(n)navigate(n,false)
+}
+window.addEventListener('hashchange',goHash);
+
 reset();
+if(location.hash)goHash();
 </script>
 <!-- Original desk photograph generated for this project with the built-in image tool.
 A cinematic photograph for the FULL BLEED environment background of a tactile narrative game, in 16:9 landscape. Camera looking straight down perfectly overhead at a beautiful old dark smoked walnut school library reading desk at night, filling every pixel, continuous fine wood grain running horizontally across the frame, uninterrupted, naturally worn and waxed, stained ring print and scratches, no plank joints. Delicate pool of warm tungsten light falling diagonally from upper left across the middle, dramatic soft shadows, rich dark chestnut burnt umber and espresso shadow tones, slightly desaturated analog color-grading. The centre 72 percent of this desk is completely EMPTY bare wood with just wood grain and fine scratches, as is the middle bottom edge AND middle top edge. This negative space is absolutely crucial, it is where the three interactive virtual books and lettering will be composited later. Only at extreme edges there are three small objects cropped out of frame: protruding from the upper left corner a small fragment of a beautiful vintage green glass banker's reading lamp with a brass fitting glowing warmly, confined to the outermost 15 percent of width. On extreme upper right edge a partially cut off matte ceramic cup of dark tea seen from above and a soft shadow. In the lower RIGHT corner only, a very thin cropped sliver of a diagonally placed ivory grid exercise notebook showing just faint handwritten mathematical calculations with a sharpened red lacquer pencil lying diagonally on it, confined to the outermost 15 percent width. A tiny out-of-focus dark leaf tip at very bottom left. Props feel incidental and are entirely pushed to frame edges. Empty space takes priority. Warm desk light not overexposed, strong falloff toward shadowy edges, subtle film grain, high fidelity textures, realistic tactile materials, art directed editorial photography. No people, no hands, no book in middle, no scattered paper, no decorative frame, no user interface, no digital elements, no obvious text or titles, no watermark.
